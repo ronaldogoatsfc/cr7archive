@@ -5,6 +5,7 @@ import ronaldoHomeVsAway from "./ronaldo-home-vs-away";
 import ronaldoUclAnalysis from "./ronaldo-ucl-analysis";
 import ronaldoAssists from "./ronaldo-assists";
 import ronaldoNationsLeague from "./ronaldo-2019-nations-league";
+import ronaldo202425NationsLeague from "./ronaldo-2024-25-nations-league";
 import ronaldoArabClubChampionsCup from "./ronaldo-2023-arab-club-champions-cup";
 import ronaldoLaLiga2011 from "./ronaldo-2011-12-la-liga";
 import ronaldo2004FACup from "./ronaldo-2004-fa-cup";
@@ -27,6 +28,7 @@ const articles = [
   ronaldoUclAnalysis,
   ronaldoAssists,
   ronaldoNationsLeague,
+  ronaldo202425NationsLeague,
   ronaldoArabClubChampionsCup,
   ronaldoLaLiga2011,
   ronaldo2004FACup,
