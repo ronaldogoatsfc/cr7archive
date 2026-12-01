@@ -111,23 +111,23 @@
   },
   {
     "id": "first-player-consecutive-fifa-club-world-cup-finals",
-    "name": "First player to score in consecutive FIFA Club World Cup Finals",
+    "name": "First player to score in consecutive FIFA Club World Cup finals",
     "category": "World Record",
     "club": "",
     "status": "Current",
     "period": "2016–2017",
     "brokenBy": "",
-    "notes": ""
+    "notes": "Scored in the 2016 final against Kashima Antlers and the 2017 final against Grêmio for Real Madrid."
   },
   {
     "id": "first-player-ten-eleven-twelve-consecutive-international-tournaments",
-    "name": "First player to score in ten, eleven, and twelve consecutive international tournaments",
+    "name": "First and only player to score in ten, eleven, and twelve consecutive international tournaments",
     "category": "World Record",
     "club": "",
     "status": "Current",
     "period": "2004–2022",
     "brokenBy": "",
-    "notes": ""
+    "notes": "Scored at twelve consecutive major international tournaments from UEFA EURO 2004 through the 2026 FIFA World Cup."
   },
   {
     "id": "most-different-national-teams-scored-against",
@@ -137,17 +137,17 @@
     "status": "Current",
     "period": "2004–",
     "brokenBy": "",
-    "notes": "48 different national teams"
+    "notes": "Scored against 49 different national teams, including Uzbekistan at the 2026 FIFA World Cup."
   },
   {
     "id": "first-player-top-scorer-four-first-tier-leagues",
-    "name": "First player to finish as top scorer in most first tier national leagues",
+    "name": "First player to finish as top scorer in four different top-flight national leagues",
     "category": "World Record",
     "club": "",
     "status": "Current",
     "period": "2008–2024",
     "brokenBy": "",
-    "notes": "Finished top scorer in 4 different top-tier national leagues"
+    "notes": "Finished top scorer in England (2007–08), Spain (2010–11, 2013–14, 2014–15), Italy (2020–21), and Saudi Arabia (2023–24)."
   },
   {
     "id": "most-penalty-kick-goals",
@@ -157,7 +157,7 @@
     "status": "Current",
     "period": "2005–",
     "brokenBy": "",
-    "notes": "180 penalty goals"
+    "notes": ""
   },
   {
     "id": "most-headed-goals",
@@ -167,7 +167,7 @@
     "status": "Current",
     "period": "2002–",
     "brokenBy": "",
-    "notes": "156 headed goals"
+    "notes": ""
   },
   {
     "id": "most-matches-won-by-a-player",
@@ -177,7 +177,7 @@
     "status": "Current",
     "period": "2002–",
     "brokenBy": "",
-    "notes": "858 wins"
+    "notes": ""
   },
   {
     "id": "most-matches-unbeaten-by-a-player",
@@ -187,7 +187,7 @@
     "status": "Current",
     "period": "2002–",
     "brokenBy": "",
-    "notes": "1100 matches unbeaten"
+    "notes": ""
   },
   {
     "id": "first-player-to-score-100-goals-for-four-clubs",
@@ -197,7 +197,7 @@
     "status": "Current",
     "period": "",
     "brokenBy": "",
-    "notes": "Real Madrid (450), Manchester United (145), Al-Nassr (129), Juventus (101)"
+    "notes": ""
   },
   {
     "id": "first-billionaire-footballer",
@@ -297,7 +297,7 @@
     "status": "Current",
     "period": "10 April 2007 – 23 November 2021",
     "brokenBy": "",
-    "notes": "140 goals"
+    "notes": ""
   },
   {
     "id": "most-goals-ucl-season",
@@ -481,13 +481,13 @@
   },
   {
     "id": "first-player-top-scorer-premier-league-laliga-serie-a",
-    "name": "First player to finish as top scorer in the Premier League, La Liga and Serie A",
+    "name": "First and only player to finish as top scorer in the Premier League, La Liga, and Serie A",
     "category": "European Record",
     "club": "",
     "status": "Current",
     "period": "2008–2021",
     "brokenBy": "",
-    "notes": ""
+    "notes": "Finished top scorer in the Premier League (2007–08), La Liga (2010–11, 2013–14, 2014–15), and Serie A (2020–21)."
   },
   {
     "id": "most-appearances-uefa-european-championship-finals",
@@ -1148,5 +1148,85 @@
     "period": "1 November 2003",
     "brokenBy": "Fábio Silva",
     "notes": "Ronaldo scored his first Premier League goal for Manchester United against Portsmouth at 18 years and 269 days. Fábio Silva broke the record for Wolves against Burnley at 18 years and 155 days in December 2020."
+  },
+  {
+    "id": "first-player-score-40-goals-la-liga-season",
+    "name": "First player to score 40 goals in a La Liga season",
+    "category": "Spanish Record",
+    "club": "",
+    "status": "Current",
+    "period": "2010–11",
+    "brokenBy": "",
+    "notes": "Ronaldo became the first player to reach 40 goals in a La Liga season for Real Madrid. Lionel Messi later surpassed the season record with 50 goals in 2011–12."
+  },
+  {
+    "id": "most-uefa-champions-league-hat-tricks",
+    "name": "Most UEFA Champions League hat-tricks: 8 (shared with Lionel Messi)",
+    "category": "European Record",
+    "club": "",
+    "status": "Current",
+    "period": "2007–2018",
+    "brokenBy": "",
+    "notes": "Ronaldo scored eight Champions League hat-tricks; Lionel Messi also scored eight."
+  },
+  {
+    "id": "most-goals-uefa-champions-league-finals",
+    "name": "Most goals scored in UEFA Champions League finals: 4",
+    "category": "European Record",
+    "club": "",
+    "status": "Current",
+    "period": "2008–2017",
+    "brokenBy": "",
+    "notes": "Scored once in 2008, once in 2014, and twice in 2017. The record is for the Champions League era, excluding the European Cup era."
+  },
+  {
+    "id": "most-premier-league-goals-man-utd-season",
+    "name": "Most Premier League goals in a season by a Manchester United player: 31",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2007–08",
+    "brokenBy": "",
+    "notes": "Scored 31 league goals in 2007–08, the highest single-season Premier League total by a Manchester United player."
+  },
+  {
+    "id": "first-player-pfa-clean-sweep",
+    "name": "First player to win all three PFA Premier League awards in one season",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2006–07",
+    "brokenBy": "",
+    "notes": "Won the PFA Players' Player of the Year, PFA Young Player of the Year, and PFA Fans' Player of the Year awards."
+  },
+  {
+    "id": "first-player-all-major-english-world-awards-one-season",
+    "name": "First player to win all major English and world individual awards in one season",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2007–08",
+    "brokenBy": "",
+    "notes": "Won the Premier League Golden Boot, Premier League Player of the Season, PFA Players' Player of the Year, FWA Footballer of the Year, European Golden Shoe, UEFA Club Footballer of the Year, FIFA World Player of the Year, and Ballon d'Or."
+  },
+  {
+    "id": "first-premier-league-player-puskas-award",
+    "name": "First Premier League player to win the FIFA Puskás Award",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2009",
+    "brokenBy": "",
+    "notes": "Won the inaugural FIFA Puskás Award for his long-range goal against Porto while playing for Manchester United."
+  },
+  {
+    "id": "most-premier-league-player-of-season-awards-man-utd",
+    "name": "Most Premier League Player of the Season awards by a Manchester United player: 2 (shared with Nemanja Vidić)",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2006–07, 2007–08",
+    "brokenBy": "",
+    "notes": "Ronaldo won the award in consecutive seasons. The overall record is two wins, shared by five players: Ronaldo, Thierry Henry, Nemanja Vidić, Kevin De Bruyne, and Mohamed Salah."
   }
 ]
