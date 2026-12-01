@@ -311,13 +311,13 @@
   },
   {
     "id": "most-goals-group-stage-ucl-season",
-    "name": "Most goals scored in group stage of a UEFA Champions League season",
-    "category": "European Record",
+    "name": "Most goals scored in a UEFA Champions League group stage/league phase: 11",
+    "category": "Former Record",
     "club": "",
-    "status": "Current",
+    "status": "Former",
     "period": "2015–16",
-    "brokenBy": "",
-    "notes": "11 goals"
+    "brokenBy": "Kylian Mbappé",
+    "notes": "Scored 11 goals for Real Madrid in the 2015–16 group stage. Mbappé surpassed the record with 13 goals for Real Madrid in the 2025–26 league phase."
   },
   {
     "id": "most-goals-ucl-knockout-phase",
