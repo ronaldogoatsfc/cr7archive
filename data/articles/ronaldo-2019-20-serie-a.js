@@ -174,8 +174,8 @@ const ronaldo201920SerieA = {
         { label: "Assists", value: "5" },
         { label: "Minutes played", value: "2,918" },
         { label: "Consecutive scoring games", value: "11" },
-        { label: "Serie A goals", value: "50" },
-        { label: "Goals in Premier League, La Liga and Serie A", value: "50+" },
+        { label: "Career Serie A goals at milestone", value: "50" },
+        { label: "50+ goals in each of three leagues", value: "50+" },
         { label: "Juventus consecutive league titles", value: "9" }
       ]
     },
