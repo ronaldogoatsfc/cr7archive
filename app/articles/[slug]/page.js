@@ -9,6 +9,7 @@ import madrid2015_16Matches from "@/data/matches/2015-16.json";
 import unitedCupMatches from "@/data/matches/2003-04.json";
 import unitedUclMatches from "@/data/matches/2007-08.json";
 import portugalEuroMatches from "@/data/matches/2015-16.json";
+import portugal202425Matches from "@/data/matches/2024-25.json";
 import unitedPremierLeagueMatches from "@/data/matches/2006-07.json";
 import unitedPremierLeague200708Matches from "@/data/matches/2007-08.json";
 import unitedPremierLeague200809Matches from "@/data/matches/2008-09.json";
@@ -68,9 +69,11 @@ function ArticleMatchLog({ date, team = "Real Madrid", competition = "La Liga" }
                     ? unitedPremierLeague200708Matches
                     : team === "Manchester United" && competition === "Premier League"
                       ? unitedPremierLeagueMatches
-                      : team === "Portugal" && competition === "UEFA European Championship"
-                        ? portugalEuroMatches
-                        : seasonMatches;
+                      : team === "Portugal" && competition === "UEFA Nations League"
+                        ? portugal202425Matches
+                        : team === "Portugal" && competition === "UEFA European Championship"
+                          ? portugalEuroMatches
+                          : seasonMatches;
   const match = matchSource.find(
     (item) => item.date === date && item.team === team && item.competition === competition
   );
@@ -181,9 +184,11 @@ function ArticleCompetitionStats({ team, competition, season }) {
               ? unitedPremierLeague200708Matches
               : isPremierLeagueSeason
                 ? unitedPremierLeagueMatches
-                : team === "Portugal" && competition === "UEFA European Championship"
-                  ? portugalEuroMatches
-                  : unitedUclMatches;
+                : team === "Portugal" && competition === "UEFA Nations League"
+                  ? portugal202425Matches
+                  : team === "Portugal" && competition === "UEFA European Championship"
+                    ? portugalEuroMatches
+                    : unitedUclMatches;
   const matches = matchSource.filter(
     (match) => match.team === team && match.competition === competition
   );
@@ -257,7 +262,7 @@ function ArticleCompetitionStats({ team, competition, season }) {
     <section className="my-4 overflow-hidden rounded-xl border border-line bg-pitch-raised/70">
       <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-4">
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-widest text-paper-dim">{is201718UclSeason ? "2017/18 UEFA Champions League" : is201617UclSeason ? "2016/17 UEFA Champions League" : is201516UclSeason ? "2015/16 UEFA Champions League" : isLaDecimaSeason ? "2013/14 UEFA Champions League" : is200809PremierLeague ? "2008/09 Premier League" : is200708PremierLeague ? "2007/08 Premier League" : isPremierLeagueSeason ? "2006/07 Premier League" : team === "Portugal" ? "2015/16 UEFA European Championship" : "2007/08 UEFA Champions League"}</p>
+          <p className="font-mono text-[10px] uppercase tracking-widest text-paper-dim">{is201718UclSeason ? "2017/18 UEFA Champions League" : is201617UclSeason ? "2016/17 UEFA Champions League" : is201516UclSeason ? "2015/16 UEFA Champions League" : isLaDecimaSeason ? "2013/14 UEFA Champions League" : is200809PremierLeague ? "2008/09 Premier League" : is200708PremierLeague ? "2007/08 Premier League" : isPremierLeagueSeason ? "2006/07 Premier League" : team === "Portugal" ? `${season} ${competition}` : "2007/08 UEFA Champions League"}</p>
           <p className="mt-1 font-display text-base font-semibold text-paper">Cristiano Ronaldo · Competition totals</p>
         </div>
         <div className="flex flex-wrap items-center gap-3 font-mono text-xs">
