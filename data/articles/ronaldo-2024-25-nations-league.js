@@ -70,7 +70,7 @@ const ronaldo202425NationsLeague = {
     },
     {
       type: "paragraph",
-      text: "In the return leg, Ronaldo missed a penalty before scoring in the 72nd minute to bring Portugal level on the night. Denmark had taken the lead, but Portugal fought back to win 5–2 after extra time and advance 5–3 on aggregate. Ronaldo's goal helped spark the comeback, while Francisco Trincão's late equalizer sent the tie into extra time."
+      text: "In the return leg, Ronaldo missed a penalty before scoring in the 72nd minute to restore Portugal's lead. Denmark had equalized after Portugal went ahead through an own goal, but Portugal fought back again to win 5–2 after extra time and advance 5–3 on aggregate. Ronaldo's goal helped spark the comeback, while Francisco Trincão's late equalizer sent the tie into extra time."
     },
     {
       type: "matchLog",
