@@ -12,6 +12,7 @@ import portugalEuroMatches from "@/data/matches/2015-16.json";
 import portugal202425Matches from "@/data/matches/2024-25.json";
 import alNassr202526Matches from "@/data/matches/2025-26.json";
 import juventus201819Matches from "@/data/matches/2018-19.json";
+import juventus201920Matches from "@/data/matches/2019-20.json";
 import unitedPremierLeagueMatches from "@/data/matches/2006-07.json";
 import unitedPremierLeague200708Matches from "@/data/matches/2007-08.json";
 import unitedPremierLeague200809Matches from "@/data/matches/2008-09.json";
@@ -52,6 +53,7 @@ function ArticleMatchLog({ date, team = "Real Madrid", competition = "La Liga" }
   const is200708PremierLeague = team === "Manchester United" && competition === "Premier League" && date >= "2007-08-01" && date <= "2008-07-31";
   const is200809PremierLeague = team === "Manchester United" && competition === "Premier League" && date >= "2008-08-01" && date <= "2009-07-31";
   const isJuventus201819SerieA = team === "Juventus" && competition === "Serie A" && date >= "2018-08-01" && date <= "2019-07-31";
+  const isJuventus201920SerieA = team === "Juventus" && competition === "Serie A" && date >= "2019-08-01" && date <= "2020-07-31";
   const matchSource = is201718MadridUclMatch
     ? madrid2017_18Matches
     : is201617MadridUclMatch
@@ -72,7 +74,9 @@ function ArticleMatchLog({ date, team = "Real Madrid", competition = "La Liga" }
                     ? unitedPremierLeague200708Matches
                     : team === "Manchester United" && competition === "Premier League"
                       ? unitedPremierLeagueMatches
-                      : isJuventus201819SerieA
+                      : isJuventus201920SerieA
+                        ? juventus201920Matches
+                        : isJuventus201819SerieA
                         ? juventus201819Matches
                         : team === "Al Nassr" && competition === "Saudi Pro League"
                         ? alNassr202526Matches
@@ -177,6 +181,7 @@ function ArticleCompetitionStats({ team, competition, season }) {
   const isPremierLeagueSeason = team === "Manchester United" && competition === "Premier League";
   const isSaudiProLeagueSeason = team === "Al Nassr" && competition === "Saudi Pro League" && season === "2025/26";
   const isJuventus201819SerieA = team === "Juventus" && competition === "Serie A" && season === "2018/19";
+  const isJuventus201920SerieA = team === "Juventus" && competition === "Serie A" && season === "2019/20";
   const is200708PremierLeague = isPremierLeagueSeason && season === "2007/08";
   const is200809PremierLeague = isPremierLeagueSeason && season === "2008/09";
   const matchSource = is201718UclSeason
@@ -193,7 +198,9 @@ function ArticleCompetitionStats({ team, competition, season }) {
               ? unitedPremierLeague200708Matches
               : isPremierLeagueSeason
                 ? unitedPremierLeagueMatches
-                : isJuventus201819SerieA
+                : isJuventus201920SerieA
+                  ? juventus201920Matches
+                  : isJuventus201819SerieA
                   ? juventus201819Matches
                   : isSaudiProLeagueSeason
                   ? alNassr202526Matches
