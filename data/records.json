@@ -837,7 +837,7 @@
     "status": "Current",
     "period": "2019–20",
     "brokenBy": "",
-    "notes": "11 matches"
+    "notes": "Scored in 11 consecutive Serie A appearances in 2019–20, equalling the record shared by Gabriel Batistuta and Fabio Quagliarella."
   },
   {
     "id": "most-goals-single-saudi-pro-league-season",
@@ -1011,13 +1011,13 @@
   },
   {
     "id": "most-goals-scored-in-a-season-juventus",
-    "name": "Most goals scored in a season (in all competitions)",
+    "name": "Most goals scored in a Juventus season (all competitions): 37",
     "category": "Club Record",
     "club": "Juventus",
     "status": "Current",
     "period": "2019–20",
     "brokenBy": "",
-    "notes": "37 goals"
+    "notes": "Scored 37 goals in 46 appearances in 2019–20, surpassing Felice Borel's previous Juventus record of 36 goals."
   },
   {
     "id": "most-expensive-footballer-in-history",
@@ -1228,5 +1228,125 @@
     "period": "2006–07, 2007–08",
     "brokenBy": "",
     "notes": "Ronaldo won the award in consecutive seasons. The overall record is two wins, shared by five players: Ronaldo, Thierry Henry, Nemanja Vidić, Kevin De Bruyne, and Mohamed Salah."
+  },
+  {
+    "id": "only-manchester-united-player-european-golden-shoe",
+    "name": "Only Manchester United player to win the European Golden Shoe",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2007–08",
+    "brokenBy": "",
+    "notes": "Won the European Golden Shoe after scoring 31 Premier League goals in the 2007–08 season."
+  },
+  {
+    "id": "only-manchester-united-player-fifa-world-player-year",
+    "name": "Only Manchester United player to win FIFA World Player of the Year",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2008",
+    "brokenBy": "",
+    "notes": "Won the FIFA World Player of the Year award in 2008 while playing for Manchester United."
+  },
+  {
+    "id": "only-manchester-united-player-puskas-award",
+    "name": "Only Manchester United player to win the FIFA Puskás Award",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2009",
+    "brokenBy": "",
+    "notes": "Won the inaugural FIFA Puskás Award in 2009 for his long-range goal against Porto while playing for Manchester United."
+  },
+  {
+    "id": "oldest-manchester-united-player-premier-league-hat-trick",
+    "name": "Oldest Manchester United player to score a Premier League hat-trick",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "12 March 2022",
+    "brokenBy": "",
+    "notes": "Scored a hat-trick against Tottenham Hotspur aged 37 years and 35 days."
+  },
+  {
+    "id": "most-premier-league-goals-portuguese-player",
+    "name": "Most Premier League goals by a Portuguese player: 103",
+    "category": "English Record",
+    "club": "",
+    "status": "Current",
+    "period": "2003–2022",
+    "brokenBy": "",
+    "notes": "Scored all 103 Premier League goals for Manchester United. Bruno Fernandes is the next-highest Portuguese scorer."
+  },
+  {
+    "id": "only-manchester-united-player-score-five-consecutive-champions-league-matches",
+    "name": "Only Manchester United player to score in five consecutive UEFA Champions League matches",
+    "category": "Club Record",
+    "club": "Manchester United",
+    "status": "Current",
+    "period": "2007–08",
+    "brokenBy": "",
+    "notes": "Scored in five consecutive UEFA Champions League appearances for Manchester United."
+  },
+  {
+    "id": "fastest-juventus-player-100-official-goals",
+    "name": "Fastest Juventus player to reach 100 official goals: 131 appearances",
+    "category": "Club Record",
+    "club": "Juventus",
+    "status": "Current",
+    "period": "2018–2021",
+    "brokenBy": "",
+    "notes": "Reached 100 goals for Juventus in his 131st appearance in all competitions."
+  },
+  {
+    "id": "fastest-player-50-serie-a-goals-three-points-era",
+    "name": "Fastest player to reach 50 Serie A goals in the three-points-for-a-win era",
+    "category": "Italian Record",
+    "club": "",
+    "status": "Current",
+    "period": "20 July 2020",
+    "brokenBy": "",
+    "notes": "Reached 50 Serie A goals in 61 appearances, the fewest appearances by any player since the three-points-for-a-win era began in 1994–95."
+  },
+  {
+    "id": "first-portuguese-player-serie-a-hat-trick",
+    "name": "First Portuguese player to score a hat-trick in Serie A",
+    "category": "Italian Record",
+    "club": "",
+    "status": "Current",
+    "period": "6 January 2020",
+    "brokenBy": "",
+    "notes": "Scored his first Serie A hat-trick in Juventus' 4–0 win against Cagliari."
+  },
+  {
+    "id": "first-player-50-goals-premier-league-laliga-serie-a",
+    "name": "First player to score 50 goals in the Premier League, La Liga, and Serie A",
+    "category": "European Record",
+    "club": "",
+    "status": "Current",
+    "period": "20 July 2020",
+    "brokenBy": "",
+    "notes": "Became the first player to reach 50 goals in each of England's Premier League, Spain's La Liga, and Italy's Serie A."
+  },
+  {
+    "id": "highest-scoring-portuguese-player-serie-a",
+    "name": "Highest-scoring Portuguese player in Serie A: 81 goals",
+    "category": "Italian Record",
+    "club": "",
+    "status": "Current",
+    "period": "2018–2021",
+    "brokenBy": "",
+    "notes": "Scored 81 Serie A goals for Juventus across three seasons."
+  },
+  {
+    "id": "first-player-win-major-domestic-trophies-england-spain-italy",
+    "name": "First player to win every major domestic trophy in England, Spain, and Italy",
+    "category": "European Record",
+    "club": "",
+    "status": "Current",
+    "period": "2003–2021",
+    "brokenBy": "",
+    "notes": "Completed the achievement after winning the Coppa Italia with Juventus in May 2021, having already won major domestic trophies with Manchester United and Real Madrid."
   }
 ]
