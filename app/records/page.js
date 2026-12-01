@@ -23,6 +23,14 @@ function countGoals(matches, predicate = () => true) {
   );
 }
 
+function countGoalEvents(matches, predicate) {
+  return matches.reduce(
+    (total, match) =>
+      total + (match.goalEvents || []).filter(predicate).length,
+    0
+  );
+}
+
 function getDynamicRecordNotes(record) {
   switch (record.id) {
     case "most-goals-official":
@@ -34,7 +42,22 @@ function getDynamicRecordNotes(record) {
     case "real-madrid-all-time-top-goalscorer":
       return `${countGoals(matches, (match) => match.team === "Real Madrid").toLocaleString("en-US")} goals`;
     case "most-goals-uefa-champions-league":
-      return `${countGoals(matches, (match) => /champions league|european cup/i.test(match.competition || "") && !/qualifying/i.test(match.competition || "")).toLocaleString("en-US")} goals`;
+      return `${countGoals(
+        matches,
+        (match) => /^(UEFA Champions League|European Cup)$/i.test(match.competition || "")
+      ).toLocaleString("en-US")} goals in the UEFA Champions League (excluding qualifying)`;
+    case "most-penalty-kick-goals":
+      return `${countGoalEvents(matches, (event) => event.goalType === "Penalty").toLocaleString("en-US")} penalty goals (excluding shoot-outs)`;
+    case "most-headed-goals":
+      return `${countGoalEvents(matches, (event) => /^(header|head)$/i.test(event.bodyPart || "")).toLocaleString("en-US")} headed goals`;
+    case "most-matches-won-by-a-player":
+      return `${matches.filter((match) => match.result === "W").length.toLocaleString("en-US")} wins`;
+    case "most-matches-unbeaten-by-a-player":
+      return `${matches.filter((match) => match.result === "W" || match.result === "D").length.toLocaleString("en-US")} matches unbeaten`;
+    case "first-player-to-score-100-goals-for-four-clubs":
+      return ["Real Madrid", "Manchester United", "Al Nassr", "Juventus"]
+        .map((club) => `${club} (${countGoals(matches, (match) => match.team === club).toLocaleString("en-US")})`)
+        .join(", ");
     default:
       return record.notes;
   }
