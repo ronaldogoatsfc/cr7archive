@@ -51,11 +51,10 @@ export default function AboutPage() {
         </h2>
 
         <p>
-          The Ronaldo Archive is independently researched and maintained. Match
-          information is reviewed and entered manually rather than being pulled
-          from a live statistical feed. When possible, information is
-          cross-checked across multiple sources to help identify discrepancies
-          and improve accuracy.
+          The Ronaldo Archive is an independently researched and maintained
+          project. All match records and statistical information are entered
+          and maintained by hand rather than automatically imported from a
+          live data feed.
         </p>
 
         <h3 className="pt-2 font-display text-xl font-semibold text-paper">
@@ -63,25 +62,73 @@ export default function AboutPage() {
         </h3>
 
         <p>
-          Match statistics, dates, results, goals, assists, ratings, and
-          advanced statistics are primarily researched using{" "}
-          <span className="text-paper">SofaScore</span> and{" "}
-          <span className="text-paper">WhoScored</span>. These sources provide
-          detailed match-level information that helps build the archive&apos;s
-          individual match records and statistical breakdowns.
+          Match information, including fixtures, dates, results, and match
+          records, is primarily collected from{" "}
+          <span className="text-paper">Messi vs Ronaldo</span>, which provides
+          information in batches covering Cristiano Ronaldo&apos;s career.
+          Detailed match statistics are primarily sourced from{" "}
+          <span className="text-paper">WhoScored</span>,{" "}
+          <span className="text-paper">FotMob</span>, and{" "}
+          <span className="text-paper">SofaScore</span>. When conflicting
+          information is identified, these sources are cross-referenced with
+          Messi vs Ronaldo and, where possible, other available records.
         </p>
 
         <p>
-          <span className="text-paper">Messi vs Ronaldo</span> is also used as
-          a supplementary reference for match information, career statistics,
-          and historical data.
+          Some statistical discrepancies may result from incorrect data
+          entries. Others may occur because certain statistics are included
+          in a provider&apos;s summary totals but are not displayed in the
+          expanded details of an individual match. As a result, figures shown
+          in individual match logs may occasionally differ from aggregated
+          statistics.
+        </p>
+
+        <h3 className="pt-2 font-display text-xl font-semibold text-paper">
+          Goals and assists
+        </h3>
+
+        <p>
+          Goals and assists are classified primarily according to{" "}
+          <span className="text-paper">Opta</span>&apos;s definitions. However,
+          this does not necessarily mean that other providers&apos;
+          classifications are incorrect.
         </p>
 
         <p>
-          Because historical football records can vary between statistical
-          providers, some figures may differ from other websites. When
-          discrepancies are identified, the archive is reviewed and updated
-          where appropriate.
+          Different statistical providers use different criteria for awarding
+          assists. For example, some providers may include events such as
+          penalties won or deflected passes that lead to goals, while Opta
+          applies its own criteria. Because of these differences, assist
+          totals can vary depending on the statistical provider and definition
+          being used.
+        </p>
+
+        <h3 className="pt-2 font-display text-xl font-semibold text-paper">
+          Historical data and statistical availability
+        </h3>
+
+        <p>
+          Detailed match statistics are not available for every match in
+          Cristiano Ronaldo&apos;s career. In particular, many matches from
+          the 2000s have limited or unavailable statistical information.
+          Rather than estimating or filling in unavailable figures, these
+          fields are left blank until reliable information can be verified
+          and added. Historical statistics may be added as they become
+          available through providers such as SofaScore, FotMob, and
+          WhoScored.
+        </p>
+
+        <h3 className="pt-2 font-display text-xl font-semibold text-paper">
+          Data maintenance and corrections
+        </h3>
+
+        <p>
+          The archive is maintained manually. Match records, statistical
+          information, and historical details are reviewed and updated as
+          additional information becomes available. Because the project
+          relies on information from multiple statistical providers, some
+          discrepancies may remain. Corrections and additional data are
+          incorporated as they are identified and verified.
         </p>
 
         <h3 className="pt-2 font-display text-xl font-semibold text-paper">
@@ -140,17 +187,17 @@ export default function AboutPage() {
 
         <p>
           The archive is an independent fan project and is not an official
-          source of Cristiano Ronaldo&apos;s career statistics. Historical
-          records can contain incomplete information, and statistics such as
-          assists, ratings, and advanced metrics may differ between providers.
-          Some matches may therefore have fewer available statistics than
-          others.
+          source of Cristiano Ronaldo&apos;s career statistics. Detailed
+          historical records are incomplete for some matches, and statistics
+          such as assists, ratings, and advanced metrics may differ between
+          providers. Some matches may therefore have fewer available
+          statistics than others. Unavailable figures are left blank rather
+          than estimated.
         </p>
 
         <p>
-          The database is continuously maintained, and corrections or
-          additional information may be added as reliable sources become
-          available.
+          The database is maintained by hand. Corrections and additional
+          information may be added as reliable sources become available.
         </p>
 
         <p>
