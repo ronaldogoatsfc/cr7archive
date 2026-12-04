@@ -8,7 +8,20 @@ import madridLaDecimaMatches from "@/data/matches/2013-14.json";
 import madrid2015_16Matches from "@/data/matches/2015-16.json";
 import unitedCupMatches from "@/data/matches/2003-04.json";
 import unitedUclMatches from "@/data/matches/2007-08.json";
-import portugalEuroMatches from "@/data/matches/2015-16.json";
+import portugalEuro2004Matches from "@/data/matches/2003-04.json";
+import portugalEuro2008Matches from "@/data/matches/2007-08.json";
+import portugalEuro2012Matches from "@/data/matches/2011-12.json";
+import portugalEuro2016Matches from "@/data/matches/2015-16.json";
+import portugalEuro2020Matches from "@/data/matches/2020-21.json";
+import portugalEuro2024Matches from "@/data/matches/2023-24.json";
+const portugalEuroMatches = [
+  ...portugalEuro2004Matches,
+  ...portugalEuro2008Matches,
+  ...portugalEuro2012Matches,
+  ...portugalEuro2016Matches,
+  ...portugalEuro2020Matches,
+  ...portugalEuro2024Matches
+];
 import portugal202425Matches from "@/data/matches/2024-25.json";
 import alNassr202526Matches from "@/data/matches/2025-26.json";
 import juventus201819Matches from "@/data/matches/2018-19.json";
