@@ -13,6 +13,7 @@ import ronaldoLaLiga2011 from "./ronaldo-2011-12-la-liga";
 import ronaldo2004FACup from "./ronaldo-2004-fa-cup";
 import ronaldo2008UCL from "./ronaldo-2008-champions-league";
 import ronaldoEuro2016 from "./ronaldo-euro-2016";
+import ronaldoEuroCareer from "./ronaldo-euro-career";
 import ronaldo200607PremierLeague from "./ronaldo-2006-07-premier-league";
 import ronaldo200708PremierLeague from "./ronaldo-2007-08-premier-league";
 import ronaldo200809PremierLeague from "./ronaldo-2008-09-premier-league";
@@ -38,6 +39,7 @@ const articles = [
   ronaldo2004FACup,
   ronaldo2008UCL,
   ronaldoEuro2016,
+  ronaldoEuroCareer,
   ronaldo200607PremierLeague,
   ronaldo200708PremierLeague,
   ronaldo200809PremierLeague,
