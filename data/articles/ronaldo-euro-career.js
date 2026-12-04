@@ -45,11 +45,6 @@ const ronaldoEuroCareer = {
       type: "paragraph",
       text: "Although Portugal fell short of the title, EURO 2004 was an important introduction to international tournament football for Ronaldo. He finished with two goals and two assists, establishing himself as an important member of the national team at only 19 years old. He was also named in the Team of the Tournament."
     },
-    {
-      type: "competitionStats",
-      team: "Portugal",
-      competition: "UEFA European Championship"
-    },
 
     { type: "heading", text: "EURO 2008: The Established Star" },
     {
@@ -68,11 +63,6 @@ const ronaldoEuroCareer = {
     {
       type: "paragraph",
       text: "EURO 2008 was a relatively quiet tournament by his standards. Nevertheless, it marked another appearance in a Portugal side increasingly built around his attacking influence."
-    },
-    {
-      type: "competitionStats",
-      team: "Portugal",
-      competition: "UEFA European Championship"
     },
 
     { type: "heading", text: "EURO 2012: Portugal's Leading Attacking Threat" },
@@ -102,11 +92,6 @@ const ronaldoEuroCareer = {
     {
       type: "paragraph",
       text: "He finished EURO 2012 with three goals, placing him among the tournament's leading scorers. More importantly, his performances against the Netherlands and Czech Republic demonstrated how central he had become to Portugal's attacking play."
-    },
-    {
-      type: "competitionStats",
-      team: "Portugal",
-      competition: "UEFA European Championship"
     },
 
     { type: "heading", text: "EURO 2016: The European Champion" },
@@ -150,11 +135,6 @@ const ronaldoEuroCareer = {
       type: "paragraph",
       text: "EURO 2016 was the moment Ronaldo finally achieved what had eluded him in 2004: becoming a European champion with Portugal. For a more detailed account of the title-winning campaign, see Cristiano Ronaldo's First International Trophy: Portugal's Euro 2016 Triumph."
     },
-    {
-      type: "competitionStats",
-      team: "Portugal",
-      competition: "UEFA European Championship"
-    },
 
     { type: "heading", text: "EURO 2020: A Record-Breaking Goalscorer" },
     {
@@ -189,11 +169,6 @@ const ronaldoEuroCareer = {
       type: "paragraph",
       text: "EURO 2020 was another major individual milestone. Ronaldo had become the competition's leading goalscorer and extended his record of scoring across multiple European Championships."
     },
-    {
-      type: "competitionStats",
-      team: "Portugal",
-      competition: "UEFA European Championship"
-    },
 
     { type: "heading", text: "EURO 2024: A Final Appearance" },
     {
@@ -220,11 +195,6 @@ const ronaldoEuroCareer = {
     {
       type: "paragraph",
       text: "EURO 2024 was not the individual tournament he would have wanted, but it marked the conclusion of an extraordinary run. From his debut as a teenager in 2004 to his final appearance two decades later, Ronaldo had been a constant presence in Portugal's European Championship history."
-    },
-    {
-      type: "competitionStats",
-      team: "Portugal",
-      competition: "UEFA European Championship"
     },
 
     { type: "heading", text: "Career Statistics and Records" },
@@ -266,6 +236,12 @@ const ronaldoEuroCareer = {
     {
       type: "paragraph",
       text: "He experienced the disappointment of losing a final, the frustration of elimination, the satisfaction of individual milestones, and the achievement of lifting the trophy. His 14 goals, 30 appearances, and six tournaments establish an extraordinary legacy in the history of the competition."
+    }
+,
+    {
+      type: "competitionStats",
+      team: "Portugal",
+      competition: "UEFA European Championship"
     }
   ]
 };
