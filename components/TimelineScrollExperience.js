@@ -1,29 +1,51 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowDown, CalendarDays } from "lucide-react";
+import { ArrowDown, CalendarDays, ChevronLeft, ChevronRight } from "lucide-react";
 
 function formatTimelineDate(dateString) {
   return new Date(dateString + "T00:00:00").toLocaleDateString("en-US", {
-    month: "short",
+    month: "long",
     day: "numeric",
     year: "numeric",
   });
+}
+
+function getMonthKey(dateString) {
+  return dateString.slice(0, 7);
 }
 
 export default function TimelineScrollExperience({ events, children }) {
   const timelineRef = useRef(null);
   const [progress, setProgress] = useState(0);
   const [activeId, setActiveId] = useState(events[0]?.anchorId || "");
-  const [selectedId, setSelectedId] = useState("");
+  const [selectedDate, setSelectedDate] = useState(events[0]?.date || "");
+  const [visibleMonth, setVisibleMonth] = useState(getMonthKey(events[0]?.date || "2002-01-01"));
 
-  const options = useMemo(
-    () => events.map((event) => ({
-      ...event,
-      label: `${formatTimelineDate(event.date)} — ${event.description}`,
-    })),
-    [events]
-  );
+  const eventsByDate = useMemo(() => {
+    const grouped = new Map();
+    events.forEach((event) => {
+      if (!grouped.has(event.date)) grouped.set(event.date, []);
+      grouped.get(event.date).push(event);
+    });
+    return grouped;
+  }, [events]);
+
+  const monthDate = new Date(visibleMonth + "-01T00:00:00");
+  const year = monthDate.getFullYear();
+  const month = monthDate.getMonth();
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  const firstWeekday = new Date(year, month, 1).getDay();
+  const calendarCells = [
+    ...Array(firstWeekday).fill(null),
+    ...Array.from({ length: daysInMonth }, (_, index) => index + 1),
+  ];
+  while (calendarCells.length % 7 !== 0) calendarCells.push(null);
+
+  const changeMonth = (offset) => {
+    const next = new Date(year, month + offset, 1);
+    setVisibleMonth(`${next.getFullYear()}-${String(next.getMonth() + 1).padStart(2, "0")}`);
+  };
 
   const updateProgress = useCallback(() => {
     const element = timelineRef.current;
@@ -75,40 +97,85 @@ export default function TimelineScrollExperience({ events, children }) {
   }, [activeId, events]);
 
   const jumpToMoment = () => {
-    const node = document.getElementById(selectedId);
+    const event = eventsByDate.get(selectedDate)?.[0];
+    const node = event ? document.getElementById(event.anchorId) : null;
     if (!node) return;
     node.scrollIntoView({ behavior: "smooth", block: "center" });
-    setActiveId(selectedId);
+    setActiveId(event.anchorId);
+  };
+
+  const selectDate = (dateString) => {
+    if (eventsByDate.has(dateString)) setSelectedDate(dateString);
   };
 
   return (
     <>
-      <div className="mb-8 flex flex-col gap-3 rounded-2xl border border-line bg-pitch-raised/70 p-4 sm:flex-row sm:items-center sm:justify-between sm:px-5">
-        <div className="flex items-center gap-2">
+      <div className="mb-8 rounded-2xl border border-line bg-pitch-raised/70 p-4 sm:p-5">
+        <div className="mb-4 flex items-center gap-2">
           <CalendarDays size={16} className="shrink-0 text-gold" />
-          <span className="font-mono text-xs uppercase tracking-[0.16em] text-paper">Jump to a moment</span>
+          <span className="font-mono text-xs uppercase tracking-[0.16em] text-paper">Jump to a date</span>
         </div>
-        <div className="flex min-w-0 flex-col gap-2 sm:w-[min(100%,620px)] sm:flex-row">
-          <select
-            value={selectedId}
-            onChange={(event) => setSelectedId(event.target.value)}
-            aria-label="Choose a timeline moment"
-            className="min-w-0 flex-1 rounded-lg border border-line bg-pitch px-3 py-2.5 text-sm text-paper outline-none transition focus:border-gold"
-          >
-            <option value="">Select a date and moment…</option>
-            {options.map((event) => (
-              <option key={event.anchorId} value={event.anchorId}>{event.label}</option>
+
+        <div className="mx-auto max-w-sm">
+          <div className="mb-4 flex items-center justify-between">
+            <button type="button" onClick={() => changeMonth(-1)} aria-label="Previous month" className="rounded-lg border border-line p-2 text-paper-dim transition hover:border-gold hover:text-gold">
+              <ChevronLeft size={16} />
+            </button>
+            <p className="font-mono text-sm font-semibold text-paper">
+              {monthDate.toLocaleDateString("en-US", { month: "long", year: "numeric" })}
+            </p>
+            <button type="button" onClick={() => changeMonth(1)} aria-label="Next month" className="rounded-lg border border-line p-2 text-paper-dim transition hover:border-gold hover:text-gold">
+              <ChevronRight size={16} />
+            </button>
+          </div>
+
+          <div className="grid grid-cols-7 gap-1 text-center">
+            {["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"].map((day) => (
+              <span key={day} className="py-2 font-mono text-[10px] uppercase text-paper-dim">{day}</span>
             ))}
-          </select>
-          <button
-            type="button"
-            onClick={jumpToMoment}
-            disabled={!selectedId}
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg border border-gold/50 px-4 py-2.5 text-xs font-semibold text-gold transition hover:bg-gold/10 disabled:cursor-not-allowed disabled:border-line disabled:text-paper-dim disabled:opacity-50"
-          >
-            Jump to <ArrowDown size={14} />
-          </button>
+            {calendarCells.map((day, index) => {
+              if (!day) return <span key={`blank-${index}`} />;
+              const dateString = `${visibleMonth}-${String(day).padStart(2, "0")}`;
+              const eligible = eventsByDate.has(dateString);
+              const selected = selectedDate === dateString;
+              return (
+                <button
+                  key={dateString}
+                  type="button"
+                  disabled={!eligible}
+                  onClick={() => selectDate(dateString)}
+                  aria-label={formatTimelineDate(dateString)}
+                  aria-pressed={selected}
+                  className={`aspect-square rounded-lg text-sm transition ${selected
+                    ? "bg-gold font-semibold text-pitch"
+                    : eligible
+                      ? "bg-pitch text-paper hover:bg-gold/20 hover:text-gold"
+                      : "cursor-not-allowed text-paper-dim/25"
+                  }`}
+                >
+                  {day}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="mt-4 flex flex-col gap-3 border-t border-line pt-4 sm:flex-row sm:items-center sm:justify-between">
+            <span className="font-mono text-xs text-paper-dim">
+              {selectedDate ? formatTimelineDate(selectedDate) : "Select an available date"}
+            </span>
+            <button
+              type="button"
+              onClick={jumpToMoment}
+              disabled={!selectedDate || !eventsByDate.has(selectedDate)}
+              className="inline-flex items-center justify-center gap-2 rounded-lg border border-gold/50 px-4 py-2.5 text-xs font-semibold text-gold transition hover:bg-gold/10 disabled:cursor-not-allowed disabled:border-line disabled:text-paper-dim disabled:opacity-50"
+            >
+              Jump to date <ArrowDown size={14} />
+            </button>
+          </div>
         </div>
+        <p className="mt-3 text-center font-mono text-[10px] text-paper-dim/70">
+          Dates without timeline entries are unavailable.
+        </p>
       </div>
 
       <div ref={timelineRef} className="timeline-scroll-experience relative">
@@ -116,7 +183,7 @@ export default function TimelineScrollExperience({ events, children }) {
           <div className="timeline-progress-fill absolute left-0 top-0 w-full" style={{ height: `${progress * 100}%` }} />
           <div className="timeline-progress-orb absolute left-1/2" style={{ top: `${progress * 100}%` }} />
         </div>
-        <div className="relative z-[1] space-y-14 pl-6 sm:pl-0">
+        <div className="relative z-[1] space-y-14 pl-8">
           {children}
         </div>
       </div>
