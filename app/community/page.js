@@ -187,7 +187,7 @@ export default function CommunityPage() {
           <p className="text-sm text-paper-dim">{quizzes.length} quizzes · {quizzes.reduce((total, quiz) => total + quiz.questions.length, 0)} questions</p>
         </div>
 
-        <div className="mt-7 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-5" aria-label="Available quizzes">
+        <div className="scrollbar-hidden mt-7 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-5" aria-label="Available quizzes">
           {quizzes.map((quiz, index) => (
             <article key={quiz.id} className="group flex w-[290px] shrink-0 snap-start flex-col rounded-2xl border border-line bg-pitch-raised p-6 transition hover:border-gold/60 sm:w-[330px]">
               <div className="flex items-center justify-between gap-3">
