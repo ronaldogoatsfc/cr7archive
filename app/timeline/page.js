@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, CalendarDays, Clock3 } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Clock3 } from "lucide-react";
 import { getTimelineEvents, getEventPresentation, getTimelineMatch, getTimelineDetails } from "@/lib/timeline";
 import TimelinePerformanceCard from "@/components/TimelinePerformanceCard";
 import TimelineMomentCard from "@/components/TimelineMomentCard";
+import TimelineScrollExperience from "@/components/TimelineScrollExperience";
 
 export const metadata = {
   title: "Career Timeline | The Ronaldo Archive",
@@ -33,14 +34,6 @@ export default function TimelinePage() {
       <section className="relative mb-16 overflow-hidden rounded-3xl border border-line bg-pitch-raised px-6 py-10 sm:px-10 sm:py-14">
         <div className="pointer-events-none absolute -right-16 -top-24 h-72 w-72 rounded-full bg-gold/10 blur-3xl" />
         <div className="relative">
-          <Link
-            href="/"
-            className="mb-10 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-paper-dim transition hover:text-gold"
-          >
-            <ArrowLeft size={14} />
-            Back to archive
-          </Link>
-
           <div className="flex flex-wrap items-end justify-between gap-8">
             <div className="max-w-3xl">
               <p className="mb-3 flex items-center gap-2 font-mono text-xs uppercase tracking-[0.25em] text-gold">
@@ -82,7 +75,7 @@ export default function TimelinePage() {
         </p>
       </div>
 
-      <div className="space-y-14">
+      <TimelineScrollExperience events={events.map(({ anchorId, date, description }) => ({ anchorId, date, description }))}>
         {years.map((year) => {
           const yearEvents = events.filter((event) => event.year === year);
 
@@ -107,7 +100,7 @@ export default function TimelinePage() {
             </section>
           );
         })}
-      </div>
+      </TimelineScrollExperience>
 
       <div className="mt-16 border-t border-line pt-8 text-center">
         <p className="text-sm text-paper-dim">The story is still being written.</p>
