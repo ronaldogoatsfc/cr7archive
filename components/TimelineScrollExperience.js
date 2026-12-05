@@ -120,11 +120,6 @@ export default function TimelineScrollExperience({ events, children }) {
         </summary>
         <div className="border-t border-line px-4 pb-4 pt-4 sm:px-5 sm:pb-5">
   
-          <div className="mb-4 flex items-center gap-2">
-            <CalendarDays size={16} className="shrink-0 text-gold" />
-            <span className="font-mono text-xs uppercase tracking-[0.16em] text-paper">Jump to a date</span>
-          </div>
-  
           <div className="mx-auto max-w-sm">
             <div className="mb-4 flex items-center justify-between">
               <button type="button" onClick={() => changeMonth(-1)} aria-label="Previous month" className="rounded-lg border border-line p-2 text-paper-dim transition hover:border-gold hover:text-gold">
