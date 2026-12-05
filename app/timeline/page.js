@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { ArrowUpRight, CalendarDays, Clock3 } from "lucide-react";
+import { CalendarDays, Clock3 } from "lucide-react";
 import { getTimelineEvents, getEventPresentation, getTimelineMatch, getTimelineDetails } from "@/lib/timeline";
 import TimelinePerformanceCard from "@/components/TimelinePerformanceCard";
 import TimelineMomentCard from "@/components/TimelineMomentCard";
@@ -102,16 +101,6 @@ export default function TimelinePage() {
         })}
       </TimelineScrollExperience>
 
-      <div className="mt-16 border-t border-line pt-8 text-center">
-        <p className="text-sm text-paper-dim">The story is still being written.</p>
-        <Link
-          href="/"
-          className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-gold transition hover:text-gold-bright"
-        >
-          Return to The Ronaldo Archive
-          <ArrowUpRight size={15} />
-        </Link>
-      </div>
     </main>
   );
 }
