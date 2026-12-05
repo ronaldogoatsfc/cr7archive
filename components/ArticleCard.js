@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { estimateReadingTime } from "@/lib/articles";
 
-export default function ArticleCard({ article }) {
+export default function ArticleCard({ article, className = "" }) {
   return (
     <Link
       href={`/articles/${article.slug}`}
-      className="group flex flex-col rounded-2xl border border-line bg-pitch-raised p-6 transition hover:border-gold"
+      className={`group flex flex-col rounded-2xl border border-line bg-pitch-raised p-6 transition hover:border-gold ${className}`}
     >
       {article.tags && article.tags.length > 0 && (
         <div className="mb-3 flex flex-wrap gap-2">
