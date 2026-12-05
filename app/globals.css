@@ -83,6 +83,17 @@ body {
   display: none;
 }
 
+.nav-scrollbar-hidden {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+.nav-scrollbar-hidden::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
 details[open] .all-articles-chevron {
   transform: rotate(180deg);
 }
