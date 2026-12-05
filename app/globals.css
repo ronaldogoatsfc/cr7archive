@@ -50,6 +50,15 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
 @keyframes ticker-scroll {
   from {
     transform: translateX(0);
