@@ -1,5 +1,53 @@
 [
   {
+    "id": "2026-12-04",
+    "date": "2026-12-04",
+    "season": "2026/27",
+    "team": "Al Nassr",
+    "competition": "Saudi Pro League",
+    "stage": "League",
+    "opponent": "Al-Qadsiah",
+    "venue": "Home",
+    "result": "W",
+    "scoreFor": 1,
+    "scoreAgainst": 0,
+    "minutesPlayed": 77,
+    "goals": 1,
+    "assists": 0,
+    "yellowCard": null,
+    "redCard": null,
+    "stats": {
+      "shots": 7,
+      "shotsOnTarget": 2,
+      "keyPasses": 1,
+      "bigChancesCreated": null,
+      "successfulDribbles": 1,
+      "aerialDuelsWon": 1,
+      "freeKickAttempts": null,
+      "accurateThroughballs": null,
+      "xG": 1.18,
+      "xA": 0.01,
+      "rating": 8.2,
+      "motm": false
+    },
+    "hasMatchComp": false,
+    "matchCompUrl": "",
+    "hasFullMatch": false,
+    "fullMatchUrl": "",
+    "goalEvents": [
+      {
+        "id": "ronaldo-goal-987",
+        "goalNumber": 987,
+        "minute": "61",
+        "goalType": "Open Play",
+        "bodyPart": "Header",
+        "shotLocation": "Inside Box",
+        "assistedBy": "Joao Félix",
+        "gameState": "Match winner"
+      }
+    ]
+  },
+  {
     "id": "2026-11-28",
     "date": "2026-11-28",
     "season": "2026/27",
