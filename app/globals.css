@@ -35,6 +35,30 @@ body {
   font-family: var(--font-inter);
 }
 
+* {
+  scrollbar-color: #252b2e var(--pitch);
+  scrollbar-width: thin;
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--pitch);
+}
+
+*::-webkit-scrollbar-thumb {
+  border: 2px solid var(--pitch);
+  border-radius: 9999px;
+  background: #252b2e;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: #343c40;
+}
+
 ::selection {
   background: var(--gold);
   color: var(--pitch);
