@@ -117,7 +117,7 @@ export default function ArticlesPage() {
         <details>
           <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-2xl font-semibold text-paper marker:content-none [&::-webkit-details-marker]:hidden">
             <span>All Articles</span>
-            <span className="font-mono text-sm font-normal text-paper-dim transition-transform [[open]>&]:rotate-180">⌄</span>
+            <span className="all-articles-chevron font-mono text-sm font-normal text-paper-dim transition-transform">⌄</span>
           </summary>
 
           <div className="mt-6">
