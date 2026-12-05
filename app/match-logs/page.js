@@ -513,6 +513,11 @@ function EventSection({ title, count, events, type }) {
 
       {open && (
         <div className="space-y-3 p-4">
+          {type === "goal" && (
+            <p className="text-xs leading-5 text-paper-dim">
+              Non-Opta goals are shown for transparency but are not included in the goal total. The credited scorer identifies the player recorded by the relevant source.
+            </p>
+          )}
           {type === "assist" && (
             <p className="text-xs leading-5 text-paper-dim">
               The count above includes only Opta-credited assists. Additional non-Opta goal involvements, such as rebounds, deflections, or fouls won, are listed separately and are not included in the assist total.
@@ -565,12 +570,21 @@ function EventSection({ title, count, events, type }) {
                   </div>
                 );
               })}
-              {events.length < count && (
-                <p className="text-xs text-paper-dim">
-                  {count - events.length} {type === "goal" ? "goal" : "assist"}
-                  {count - events.length === 1 ? "" : "s"} still need event details.
-                </p>
-              )}
+              {(() => {
+                const creditedEventCount =
+                  type === "goal"
+                    ? events.filter((event) => event.optaGoal !== false).length
+                    : type === "assist"
+                      ? events.filter((event) => event.optaAssist !== false).length
+                      : events.length;
+                const missingCount = count - creditedEventCount;
+                return missingCount > 0 ? (
+                  <p className="text-xs text-paper-dim">
+                    {missingCount} {type === "goal" ? "goal" : "assist"}
+                    {missingCount === 1 ? "" : "s"} still need event details.
+                  </p>
+                ) : null;
+              })()}
             </>
           ) : (
             <p className="text-sm leading-6 text-paper-dim">
