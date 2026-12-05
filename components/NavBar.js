@@ -198,7 +198,7 @@ export default function NavBar() {
                   <X size={21} />
                 </button>
               </div>
-              <nav className="flex-1 overflow-y-auto px-4 py-5" aria-label="Sidebar navigation">
+              <nav className="scrollbar-hidden flex-1 overflow-y-auto px-4 py-5" aria-label="Sidebar navigation">
                 <div className="mb-5">
                   <Link href="/search" onClick={() => setSidebarOpen(false)} className="flex items-center gap-3 rounded-lg border border-line bg-pitch px-4 py-3 text-sm text-paper-dim transition hover:border-gold hover:text-gold">
                     <Search size={17} /> Search the archive
