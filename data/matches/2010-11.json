@@ -2826,6 +2826,17 @@
         "assistedPlayer": "Pepe",
         "optaAssist": true
       }
+    ],
+    "goalEvents": [
+      {
+        "id": "ronaldo-non-opta-goal-sociedad-2010",
+        "minute": "74",
+        "goalType": "Free Kick",
+        "shotLocation": "Outside Box",
+        "optaGoal": false,
+        "creditedScorer": "Pepe",
+        "description": "Ronaldo's free kick deflected off Pepe and entered the net. The goal was recorded under Pepe's name, although Pepe and Real Madrid credited Ronaldo."
+      }
     ]
   },
   {
