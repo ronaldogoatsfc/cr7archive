@@ -59,6 +59,10 @@ body {
   display: none;
 }
 
+details[open] .all-articles-chevron {
+  transform: rotate(180deg);
+}
+
 @keyframes ticker-scroll {
   from {
     transform: translateX(0);
