@@ -119,6 +119,7 @@ function getGoalEventOptions(key) {
   return [...new Set(
     matches.flatMap((match) =>
       (match.goalEvents || [])
+        .filter((event) => event.optaGoal !== false)
         .map((event) => event[key])
         .filter((value) => typeof value === "string" && value.trim())
     )
@@ -261,6 +262,15 @@ function nonOptaAssistCount(matches) {
   );
 }
 
+function nonOptaGoalCount(matches) {
+  return matches.reduce(
+    (total, match) =>
+      total +
+      (match.goalEvents || []).filter((event) => event.optaGoal === false).length,
+    0
+  );
+}
+
 function detailedStatsTotals(matches) {
   const fields = [
     ["shots", "Shots"],
@@ -320,6 +330,7 @@ function goalEventSummary(matches) {
     const counts = new Map();
     for (const match of matches) {
       for (const event of match.goalEvents || []) {
+        if (event.optaGoal === false) continue;
         const values =
           key === "gameState"
             ? getGameStateCategories(event)
@@ -375,7 +386,7 @@ function goalFilterDetails(matches, filters) {
   return definitions.map(({ label, matches: matchesEvent }) => {
     const count = matches.reduce(
       (total, match) =>
-        total + (match.goalEvents || []).filter(matchesEvent).length,
+        total + (match.goalEvents || []).filter((event) => event.optaGoal !== false && matchesEvent(event)).length,
       0
     );
     return `${count.toLocaleString()} ${label}`;
@@ -453,13 +464,16 @@ function EventSection({ title, count, events, type }) {
   const nonOptaCount =
     type === "assist"
       ? (events || []).filter((event) => event.optaAssist === false).length
-      : 0;
+      : type === "goal"
+        ? (events || []).filter((event) => event.optaGoal === false).length
+        : 0;
   const fields =
     type === "goal"
       ? [
           ["goalType", "Goal type"],
           ["bodyPart", "Finish"],
           ["shotLocation", "Shot location"],
+          ["creditedScorer", "Credited scorer"],
           ["goalkeeper", "Goalkeeper"],
           ["assistedBy", "Assisted by"],
           ["gameState", "Game state"],
@@ -488,7 +502,7 @@ function EventSection({ title, count, events, type }) {
           <span className="font-mono text-xs text-paper-dim">({count})</span>
           {nonOptaCount > 0 && (
             <span className="font-mono text-[10px] font-medium text-gold">
-              {nonOptaCount} non-Opta assist{nonOptaCount === 1 ? "" : "s"}
+              {nonOptaCount} non-Opta {type === "goal" ? "goal" : "assist"}{nonOptaCount === 1 ? "" : "s"}
             </span>
           )}
         </span>
@@ -522,7 +536,7 @@ function EventSection({ title, count, events, type }) {
                   >
                     <div className="mb-2 flex flex-wrap items-center gap-2">
                       <span className="font-mono text-xs font-semibold text-gold">
-                        {type === "goal" ? `Goal${event.goalNumber ? ` #${event.goalNumber}` : ` ${index + 1}`}` : event.optaAssist ? `Assist${event.assistNumber ? ` #${event.assistNumber}` : ` ${index + 1}`}` : "Non-Opta involvement"}
+                        {type === "goal" ? (event.optaGoal === false ? "Non-Opta goal" : `Goal${event.goalNumber ? ` #${event.goalNumber}` : ` ${index + 1}`}`) : event.optaAssist ? `Assist${event.assistNumber ? ` #${event.assistNumber}` : ` ${index + 1}`}` : "Non-Opta involvement"}
                       </span>
                       {event.minute !== undefined && event.minute !== null && (
                         <span className="rounded-full bg-pitch-raised px-2 py-0.5 font-mono text-xs text-paper-dim">
@@ -839,7 +853,7 @@ function MatchDetail({ match }) {
 
   return (
     <div className="border-t border-line/60 bg-pitch px-4 py-5">
-        {(match.goals > 0 || match.assists > 0 || match.assistEvents?.length > 0) && (
+        {(match.goals > 0 || match.assists > 0 || match.goalEvents?.length > 0 || match.assistEvents?.length > 0) && (
           <div className="mb-5 space-y-2">
             <p className="mb-2 font-mono text-[10px] uppercase tracking-widest text-gold">
               Goal involvements
@@ -1058,6 +1072,7 @@ export default function MatchLogsPage() {
   }, [filtered, includeUnofficialStats]);
   const goalSummary = useMemo(() => goalEventSummary(filtered), [filtered]);
   const nonOptaAssists = useMemo(() => nonOptaAssistCount(filtered), [filtered]);
+  const nonOptaGoals = useMemo(() => nonOptaGoalCount(filtered), [filtered]);
   const unofficialStatsMatches = useMemo(
     () => filtered.filter((match) => match.statsStatus === "unofficial" && match.statsSource === "manual").length,
     [filtered]
@@ -1402,7 +1417,10 @@ export default function MatchLogsPage() {
         <StatCard
           label="Goals"
           value={totals.goals}
-          detail={goalFilterCounts.length > 0 ? goalFilterCounts.join(" · ") : undefined}
+          detail={[
+            goalFilterCounts.length > 0 ? goalFilterCounts.join(" · ") : null,
+            `${nonOptaGoals} non-Opta goals (not included in total)`,
+          ].filter(Boolean).join(" · ")}
         />
         <StatCard
           label="Assists"
