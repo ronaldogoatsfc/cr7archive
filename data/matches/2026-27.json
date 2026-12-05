@@ -279,7 +279,20 @@
     "hasMatchComp": false,
     "matchCompUrl": "",
     "hasFullMatch": false,
-    "fullMatchUrl": ""
+    "fullMatchUrl": "",
+    "goalEvents": [
+      {
+        "id": "ronaldo-non-opta-goal-alfaisaly-2026",
+        "minute": "49",
+        "goalType": "Open Play",
+        "bodyPart": "Header",
+        "shotLocation": "Inside Box",
+        "assistedBy": "João Félix",
+        "optaGoal": false,
+        "creditedScorer": "Andrei Girotto",
+        "description": "Ronaldo's header was diverted by Andrei Girotto before crossing the line. Opta records it as an own goal, while the Saudi Pro League initially credited Ronaldo."
+      }
+    ]
   },
   {
     "id": "2026-10-20",
