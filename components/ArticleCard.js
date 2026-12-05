@@ -20,11 +20,11 @@ export default function ArticleCard({ article, className = "" }) {
         </div>
       )}
 
-      <h3 className="font-display text-xl font-semibold text-paper transition group-hover:text-gold">
+      <h3 className="line-clamp-2 font-display text-xl font-semibold text-paper transition group-hover:text-gold">
         {article.title}
       </h3>
 
-      <p className="mt-2 flex-1 text-sm text-paper-dim">
+      <p className="mt-2 line-clamp-3 flex-1 text-sm text-paper-dim">
         {article.description}
       </p>
 
