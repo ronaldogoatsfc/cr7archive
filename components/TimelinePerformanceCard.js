@@ -131,7 +131,6 @@ export default function TimelinePerformanceCard({ event, match, presentation, de
             ) : null;
           })()}
         </button>
-        <span className="absolute left-[7px] top-0 hidden h-full w-px bg-gradient-to-b from-gold/50 via-line to-transparent sm:block" />
       </article>
 
       {open && (
