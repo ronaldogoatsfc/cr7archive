@@ -164,7 +164,7 @@ function Select({ label, value, onChange, options, allLabel = "All", infoTitle, 
   return (
     <label className="flex flex-col gap-1">
       {/* Align the label text and info button horizontally */}
-      <div className="flex items-center gap-1.5">
+      <div className="flex h-5 items-center gap-1.5">
         <span className="font-mono text-[10px] uppercase tracking-widest text-paper-dim">
           {label}
         </span>
@@ -197,7 +197,7 @@ function Select({ label, value, onChange, options, allLabel = "All", infoTitle, 
 function MinSelect({ label, value, onChange, options, infoTitle, infoContent }) {
   return (
     <label className="flex flex-col gap-1">
-      <div className="flex items-center gap-1.5">
+      <div className="flex h-5 items-center gap-1.5">
         <span className="font-mono text-[10px] uppercase tracking-widest text-paper-dim">
           {label}
         </span>
