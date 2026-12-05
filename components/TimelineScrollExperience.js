@@ -27,12 +27,14 @@ export default function TimelineScrollExperience({ events, children }) {
 
   const updateProgress = useCallback(() => {
     const element = timelineRef.current;
-    if (!element) return;
-    const rect = element.getBoundingClientRect();
-    const midpoint = window.innerHeight * 0.48;
-    const next = Math.max(0, Math.min(1, (midpoint - rect.top) / rect.height));
+    const activeNode = activeId ? document.getElementById(activeId) : null;
+    if (!element || !activeNode) return;
+    const timelineRect = element.getBoundingClientRect();
+    const activeRect = activeNode.getBoundingClientRect();
+    const activeCenter = activeRect.top + activeRect.height / 2;
+    const next = Math.max(0, Math.min(1, (activeCenter - timelineRect.top) / timelineRect.height));
     setProgress(next);
-  }, []);
+  }, [activeId]);
 
   useEffect(() => {
     updateProgress();
