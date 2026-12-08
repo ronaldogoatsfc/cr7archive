@@ -466,6 +466,10 @@ function ArticleBlock({ block }) {
     return <ArticleCompetitionStats team={block.team} competition={block.competition} season={block.season} />;
   }
 
+  if (block.type === "assistVisualizations") {
+    return <ArticleAssistVisualizations mode={block.mode} />;
+  }
+
   if (block.type === "table") {
     return (
       <div className="my-8 overflow-x-auto rounded-xl border border-line">
