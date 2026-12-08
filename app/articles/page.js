@@ -16,7 +16,7 @@ const statisticalAnalysisSlugs = new Set([
 const featuredSlugs = [
   "ronaldo-euro-career",
   "ronaldo-ucl-analysis",
-  "ronaldo-scoring-rate",
+  "ronaldo-assists",
 ];
 
 function ArticleRail({ title, articles }) {
