@@ -26,20 +26,31 @@ const ronaldo_assists = {
       text: "Assists by Team, Season, and Competition"
     },
     {
-      type: "assistVisualizations",
-      mode: "opta"
-    },
-    {
       type: "paragraph",
       text: "Real Madrid accounts for the largest share of Ronaldo's recorded assists. His nine seasons in Spain combined sustained goalscoring output with a significant creative contribution, while his totals at Manchester United, Portugal, Juventus, and Al-Nassr reflect different roles, teammates, and amounts of time spent at each club. These totals show where the recorded assists occurred; they do not, on their own, measure the full extent of his chance creation."
     },
     {
-      type: "paragraph",
-      text: "The seasonal distribution also illustrates how his creative output changed across his career. The 2014/15 season stands out as his highest recorded assist season, with 21. His Real Madrid years were particularly consistent for double-digit assist totals, while his figures at other clubs varied with his role and the number of matches represented in the archive."
+      type: "assistVisualizations",
+      mode: "opta",
+      chart: "team"
     },
     {
       type: "paragraph",
-      text: "La Liga has the largest competition total, followed by the UEFA Champions League. Competitions with no recorded Opta-defined assists are omitted from the chart so that the visualization focuses on competitions in which he registered at least one."
+      text: "The seasonal distribution illustrates how his creative output changed across his career. The 2014/15 season stands out as his highest recorded assist season, with 21. His Real Madrid years were particularly consistent for double-digit assist totals, while his figures at other clubs varied with his role and the number of matches represented in the archive."
+    },
+    {
+      type: "assistVisualizations",
+      mode: "opta",
+      chart: "season"
+    },
+    {
+      type: "paragraph",
+      text: "La Liga has the largest competition total, followed by the UEFA Champions League. Competitions with no recorded Opta-defined assists are omitted so the chart focuses on competitions in which he registered at least one."
+    },
+    {
+      type: "assistVisualizations",
+      mode: "opta",
+      chart: "competition"
     },
     {
       type: "heading",
@@ -48,6 +59,11 @@ const ronaldo_assists = {
     {
       type: "paragraph",
       text: "Most of Ronaldo's assist-producing appearances resulted in one recorded assist, while matches with two or more assists were less frequent. Two standout examples are his hat-tricks of assists against Aston Villa in 2007/08 and Almería in 2010/11. The distribution is based on the assist total recorded for each match, rather than the number of goals he helped create through broader interpretations."
+    },
+    {
+      type: "assistVisualizations",
+      mode: "opta",
+      chart: "distribution"
     },
 
     {
@@ -79,8 +95,18 @@ const ronaldo_assists = {
       text: "A Statistical Snapshot of the Difference"
     },
     {
+      type: "paragraph",
+      text: "The comparison below separates two categories rather than combining them into one headline figure. Opta-defined assists remain the archive's standardized total; non-Opta contributions are displayed alongside them to show how broader criteria can change the count."
+    },
+    {
       type: "assistVisualizations",
-      mode: "discrepancy"
+      mode: "discrepancy",
+      chart: "team"
+    },
+    {
+      type: "assistVisualizations",
+      mode: "discrepancy",
+      chart: "season"
     },
     {
       type: "paragraph",
