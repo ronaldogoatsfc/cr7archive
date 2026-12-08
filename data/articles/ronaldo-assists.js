@@ -109,6 +109,11 @@ const ronaldo_assists = {
       chart: "season"
     },
     {
+      type: "assistVisualizations",
+      mode: "discrepancy",
+      chart: "distribution"
+    },
+    {
       type: "paragraph",
       text: "The additional contributions shown above are specific events that have been identified and recorded in the archive as non-Opta. They illustrate how the total can increase when a broader set of actions is recognized. They should not be mistaken for a complete alternative career tally: other databases may include different events, apply different rules, or have records that the archive has not independently documented."
     },
