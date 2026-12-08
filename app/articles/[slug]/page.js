@@ -347,14 +347,14 @@ function ArticleAssistBarChart({ title, description, rows, orientation = "horizo
             return (
               <div key={row.label} className="flex h-full min-w-[42px] flex-1 flex-col items-center justify-end gap-2">
                 <span className="data-mono text-[10px] text-paper">{total}</span>
-                <div className="flex h-[78%] w-full max-w-12 flex-col justify-end overflow-hidden rounded-t-sm bg-pitch">
+                <div title={`${row.label}: ${total} assists`} className="flex h-[78%] w-full max-w-12 flex-col justify-end overflow-hidden rounded-t-sm bg-pitch">
                   {stacked ? (
                     <>
-                      {row.nonOpta > 0 && <div className="w-full bg-gold-bright" style={{ height: `${nonOptaHeight}%` }} />}
-                      {row.opta > 0 && <div className="w-full bg-turf-bright" style={{ height: `${optaHeight}%` }} />}
+                      {row.nonOpta > 0 && <div title={`Non-Opta contributions: ${row.nonOpta}`} className="w-full bg-gold-bright" style={{ height: `${nonOptaHeight}%` }} />}
+                      {row.opta > 0 && <div title={`Opta assists: ${row.opta}`} className="w-full bg-turf-bright" style={{ height: `${optaHeight}%` }} />}
                     </>
                   ) : (
-                    <div className="w-full rounded-t-sm bg-gold" style={{ height: `${(total / maxValue) * 100}%` }} />
+                    <div title={`${row.label}: ${total} assists`} className="w-full rounded-t-sm bg-gold" style={{ height: `${(total / maxValue) * 100}%` }} />
                   )}
                 </div>
                 <span className="max-w-full truncate text-[10px] text-paper-dim" title={row.label}>{row.label}</span>
@@ -388,11 +388,11 @@ function ArticleAssistBarChart({ title, description, rows, orientation = "horizo
                   <span className="min-w-0 truncate text-paper-dim">{row.label}</span>
                   <span className="data-mono shrink-0 font-medium text-paper">{total}</span>
                 </div>
-                <div className="flex h-3 overflow-hidden rounded-full bg-pitch">
+                <div title={`${row.label}: ${total} assists`} className="flex h-3 overflow-hidden rounded-full bg-pitch">
                   {stacked ? (
                     <>
-                      <div className="h-full bg-turf-bright" style={{ width: `${(row.opta / maxValue) * 100}%` }} />
-                      <div className="h-full bg-gold-bright" style={{ width: `${(row.nonOpta / maxValue) * 100}%` }} />
+                      <div title={`Opta assists: ${row.opta}`} className="h-full bg-turf-bright" style={{ width: `${(row.opta / maxValue) * 100}%` }} />
+                      <div title={`Non-Opta contributions: ${row.nonOpta}`} className="h-full bg-gold-bright" style={{ width: `${(row.nonOpta / maxValue) * 100}%` }} />
                     </>
                   ) : (
                     <div className="h-full rounded-full bg-gold" style={{ width: `${(total / maxValue) * 100}%` }} />
@@ -435,15 +435,45 @@ function ArticleAssistVisualizations({ mode = "opta", chart = "team" }) {
   const nonOptaTotal = matches.reduce((total, match) => total + (match.assistEvents || []).filter((event) => event.optaAssist === false).length, 0);
 
   if (mode === "discrepancy") {
+    if (chart === "distribution") {
+      const distribution = new Map();
+      matches.forEach((match) => {
+        const total = (Number.isFinite(match.assists) ? match.assists : 0)
+          + (match.assistEvents || []).filter((event) => event.optaAssist === false).length;
+        if (total > 0) {
+          const label = total >= 3 ? "3+ assists" : `${total} assist${total === 1 ? "" : "s"}`;
+          distribution.set(label, (distribution.get(label) || 0) + 1);
+        }
+      });
+      const rows = ["1 assist", "2 assists", "3+ assists"]
+        .filter((label) => distribution.has(label))
+        .map((label) => ({ label, value: distribution.get(label) }));
+      return (
+        <ArticleAssistBarChart
+          title="Assist distribution"
+          description="Appearances grouped by the total number of Opta assists and documented non-Opta contributions."
+          rows={rows}
+          orientation="horizontal"
+        />
+      );
+    }
+
     const rows = groupedRows(chart === "season" ? "season" : "team", true);
+    const chronologicalRows = chart === "season"
+      ? [...rows].sort((a, b) => {
+          const yearA = Number(String(a.label).match(/\\d{4}/)?.[0] || 0);
+          const yearB = Number(String(b.label).match(/\\d{4}/)?.[0] || 0);
+          return yearA - yearB || String(a.label).localeCompare(String(b.label));
+        })
+      : rows;
     return (
       <ArticleAssistBarChart
         title={chart === "season" ? "Total assists by season" : "Total assists by team"}
         description={chart === "season"
           ? "Each season combines Opta-defined assists with separately documented non-Opta contributions."
           : "Each team combines Opta-defined assists with separately documented non-Opta contributions."}
-        rows={rows}
-        orientation="horizontal"
+        rows={chronologicalRows}
+        orientation={chart === "season" ? "vertical" : "horizontal"}
         stacked
       />
     );
