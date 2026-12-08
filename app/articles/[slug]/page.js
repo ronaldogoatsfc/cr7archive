@@ -329,7 +329,7 @@ function ArticleCompetitionStats({ team, competition, season }) {
 }
 
 
-function ArticleAssistBarChart({ title, description, rows, orientation = "horizontal", stacked = false }) {
+function ArticleAssistBarChart({ title, description, rows, orientation = "horizontal", stacked = false, tooltipLabelOnly = false }) {
   const maxValue = Math.max(...rows.map((row) => stacked ? row.opta + row.nonOpta : row.value), 1);
 
   if (orientation === "vertical") {
@@ -357,7 +357,9 @@ function ArticleAssistBarChart({ title, description, rows, orientation = "horizo
                 >
                   <div className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 -translate-x-1/2 whitespace-nowrap rounded-lg border border-line bg-pitch-raised px-3 py-2 font-mono text-[11px] text-paper opacity-0 shadow-xl transition-opacity group-hover:opacity-100 group-focus:opacity-100">
                     <p className="mb-1 font-semibold text-paper">{row.label}</p>
-                    {stacked ? (
+                    {tooltipLabelOnly ? (
+                      <p>{row.label}</p>
+                    ) : stacked ? (
                       <>
                         <p className="text-turf-bright">Opta assists: {row.opta}</p>
                         <p className="text-gold-bright">Non-Opta: {row.nonOpta}</p>
@@ -417,7 +419,9 @@ function ArticleAssistBarChart({ title, description, rows, orientation = "horizo
                 >
                   <div className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 -translate-x-1/2 whitespace-nowrap rounded-lg border border-line bg-pitch-raised px-3 py-2 font-mono text-[11px] text-paper opacity-0 shadow-xl transition-opacity group-hover:opacity-100 group-focus:opacity-100">
                     <p className="mb-1 font-semibold text-paper">{row.label}</p>
-                    {stacked ? (
+                    {tooltipLabelOnly ? (
+                      <p>{row.label}</p>
+                    ) : stacked ? (
                       <>
                         <p className="text-turf-bright">Opta assists: {row.opta}</p>
                         <p className="text-gold-bright">Non-Opta: {row.nonOpta}</p>
@@ -542,6 +546,7 @@ function ArticleAssistVisualizations({ mode = "opta", chart = "team" }) {
       description={config.description}
       rows={config.rows}
       orientation={config.orientation}
+      tooltipLabelOnly={chart === "season" || chart === "competition"}
     />
   );
 }
