@@ -347,17 +347,36 @@ function ArticleAssistBarChart({ title, description, rows, orientation = "horizo
             return (
               <div key={row.label} className="flex h-full min-w-[42px] flex-1 flex-col items-center justify-end gap-2">
                 <span className="data-mono text-[10px] text-paper">{total}</span>
-                <div title={`${row.label}: ${total} assists`} className="flex h-[78%] w-full max-w-12 flex-col justify-end overflow-hidden rounded-t-sm bg-pitch">
+                <div
+                  className="group relative flex h-[78%] w-full max-w-12 flex-col justify-end overflow-visible rounded-t-sm bg-pitch focus:outline-none focus-visible:ring-1 focus-visible:ring-gold"
+                  tabIndex={0}
+                  role="img"
+                  aria-label={stacked
+                    ? `${row.label}: ${row.opta} Opta assists, ${row.nonOpta} non-Opta contributions, ${total} total`
+                    : `${row.label}: ${total} assists`}
+                >
+                  <div className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 -translate-x-1/2 whitespace-nowrap rounded-lg border border-line bg-pitch-raised px-3 py-2 font-mono text-[11px] text-paper opacity-0 shadow-xl transition-opacity group-hover:opacity-100 group-focus:opacity-100">
+                    <p className="mb-1 font-semibold text-paper">{row.label}</p>
+                    {stacked ? (
+                      <>
+                        <p className="text-turf-bright">Opta assists: {row.opta}</p>
+                        <p className="text-gold-bright">Non-Opta: {row.nonOpta}</p>
+                        <p className="mt-1 border-t border-line pt-1">Total: {total}</p>
+                      </>
+                    ) : (
+                      <p>Assists: {total}</p>
+                    )}
+                  </div>
                   {stacked ? (
                     <>
-                      {row.nonOpta > 0 && <div title={`Non-Opta contributions: ${row.nonOpta}`} className="w-full bg-gold-bright" style={{ height: `${nonOptaHeight}%` }} />}
-                      {row.opta > 0 && <div title={`Opta assists: ${row.opta}`} className="w-full bg-turf-bright" style={{ height: `${optaHeight}%` }} />}
+                      {row.nonOpta > 0 && <div className="w-full bg-gold-bright" style={{ height: `${nonOptaHeight}%` }} />}
+                      {row.opta > 0 && <div className="w-full bg-turf-bright" style={{ height: `${optaHeight}%` }} />}
                     </>
                   ) : (
-                    <div title={`${row.label}: ${total} assists`} className="w-full rounded-t-sm bg-gold" style={{ height: `${(total / maxValue) * 100}%` }} />
+                    <div className="w-full rounded-t-sm bg-gold" style={{ height: `${(total / maxValue) * 100}%` }} />
                   )}
                 </div>
-                <span className="max-w-full truncate text-[10px] text-paper-dim" title={row.label}>{row.label}</span>
+                <span className="max-w-full truncate text-[10px] text-paper-dim">{row.label}</span>
               </div>
             );
           })}
@@ -388,11 +407,30 @@ function ArticleAssistBarChart({ title, description, rows, orientation = "horizo
                   <span className="min-w-0 truncate text-paper-dim">{row.label}</span>
                   <span className="data-mono shrink-0 font-medium text-paper">{total}</span>
                 </div>
-                <div title={`${row.label}: ${total} assists`} className="flex h-3 overflow-hidden rounded-full bg-pitch">
+                <div
+                  className="group relative flex h-3 overflow-visible rounded-full bg-pitch focus:outline-none focus-visible:ring-1 focus-visible:ring-gold"
+                  tabIndex={0}
+                  role="img"
+                  aria-label={stacked
+                    ? `${row.label}: ${row.opta} Opta assists, ${row.nonOpta} non-Opta contributions, ${total} total`
+                    : `${row.label}: ${total} assists`}
+                >
+                  <div className="pointer-events-none absolute bottom-full left-1/2 z-20 mb-2 -translate-x-1/2 whitespace-nowrap rounded-lg border border-line bg-pitch-raised px-3 py-2 font-mono text-[11px] text-paper opacity-0 shadow-xl transition-opacity group-hover:opacity-100 group-focus:opacity-100">
+                    <p className="mb-1 font-semibold text-paper">{row.label}</p>
+                    {stacked ? (
+                      <>
+                        <p className="text-turf-bright">Opta assists: {row.opta}</p>
+                        <p className="text-gold-bright">Non-Opta: {row.nonOpta}</p>
+                        <p className="mt-1 border-t border-line pt-1">Total: {total}</p>
+                      </>
+                    ) : (
+                      <p>Assists: {total}</p>
+                    )}
+                  </div>
                   {stacked ? (
                     <>
-                      <div title={`Opta assists: ${row.opta}`} className="h-full bg-turf-bright" style={{ width: `${(row.opta / maxValue) * 100}%` }} />
-                      <div title={`Non-Opta contributions: ${row.nonOpta}`} className="h-full bg-gold-bright" style={{ width: `${(row.nonOpta / maxValue) * 100}%` }} />
+                      <div className="h-full bg-turf-bright" style={{ width: `${(row.opta / maxValue) * 100}%` }} />
+                      <div className="h-full bg-gold-bright" style={{ width: `${(row.nonOpta / maxValue) * 100}%` }} />
                     </>
                   ) : (
                     <div className="h-full rounded-full bg-gold" style={{ width: `${(total / maxValue) * 100}%` }} />
@@ -433,6 +471,11 @@ function ArticleAssistVisualizations({ mode = "opta", chart = "team" }) {
   };
   const optaTotal = sumAssists(matches);
   const nonOptaTotal = matches.reduce((total, match) => total + (match.assistEvents || []).filter((event) => event.optaAssist === false).length, 0);
+  const sortSeasonsChronologically = (rows) => [...rows].sort((a, b) => {
+    const yearA = Number(String(a.label).match(/\d{4}/)?.[0] || Number.MAX_SAFE_INTEGER);
+    const yearB = Number(String(b.label).match(/\d{4}/)?.[0] || Number.MAX_SAFE_INTEGER);
+    return yearA - yearB || String(a.label).localeCompare(String(b.label));
+  });
 
   if (mode === "discrepancy") {
     if (chart === "distribution") {
@@ -459,13 +502,7 @@ function ArticleAssistVisualizations({ mode = "opta", chart = "team" }) {
     }
 
     const rows = groupedRows(chart === "season" ? "season" : "team", true);
-    const chronologicalRows = chart === "season"
-      ? [...rows].sort((a, b) => {
-          const yearA = Number(String(a.label).match(/\\d{4}/)?.[0] || 0);
-          const yearB = Number(String(b.label).match(/\\d{4}/)?.[0] || 0);
-          return yearA - yearB || String(a.label).localeCompare(String(b.label));
-        })
-      : rows;
+    const chronologicalRows = chart === "season" ? sortSeasonsChronologically(rows) : rows;
     return (
       <ArticleAssistBarChart
         title={chart === "season" ? "Total assists by season" : "Total assists by team"}
@@ -494,7 +531,7 @@ function ArticleAssistVisualizations({ mode = "opta", chart = "team" }) {
 
   const config = {
     team: { title: "Assists by team", description: "Opta-defined assists recorded across Ronaldo's clubs and Portugal.", rows: groupedRows("team"), orientation: "horizontal" },
-    season: { title: "Assists by season", description: "Season-by-season distribution of Opta-defined assists.", rows: groupedRows("season"), orientation: "vertical" },
+    season: { title: "Assists by season", description: "Season-by-season distribution of Opta-defined assists.", rows: sortSeasonsChronologically(groupedRows("season")), orientation: "vertical" },
     competition: { title: "Assists by competition", description: "Competitions with at least one recorded Opta-defined assist.", rows: groupedRows("competition"), orientation: "vertical" },
     distribution: { title: "Assists per match", description: "Appearances in which Ronaldo recorded one, two, or three or more Opta-defined assists.", rows: distributionRows, orientation: "horizontal" }
   }[chart] || { title: "Assists by team", rows: groupedRows("team"), orientation: "horizontal" };
