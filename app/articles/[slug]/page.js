@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import articles from "@/data/articles";
+import allMatches from "@/data/all-matches";
 import madrid2016_17Matches from "@/data/matches/2016-17.json";
 import madrid2017_18Matches from "@/data/matches/2017-18.json";
 import seasonMatches from "@/data/matches/2011-12.json";
@@ -327,6 +328,125 @@ function ArticleCompetitionStats({ team, competition, season }) {
   );
 }
 
+
+function ArticleAssistBarChart({ title, description, rows, label = "Assists" }) {
+  const maxValue = Math.max(...rows.map((row) => row.value), 1);
+
+  return (
+    <section className="rounded-xl border border-line bg-pitch-raised/60 p-4 sm:p-5">
+      <div className="mb-4">
+        <h3 className="font-display text-base font-semibold text-paper">{title}</h3>
+        {description && <p className="mt-1 text-xs leading-relaxed text-paper-dim">{description}</p>}
+      </div>
+      {rows.length ? (
+        <div className="space-y-3">
+          {rows.map((row) => (
+            <div key={row.label}>
+              <div className="mb-1 flex items-center justify-between gap-3 text-xs">
+                <span className="min-w-0 truncate text-paper-dim">{row.label}</span>
+                <span className="data-mono shrink-0 font-medium text-paper">{row.value}</span>
+              </div>
+              <div className="h-2 overflow-hidden rounded-full bg-pitch">
+                <div className="h-full rounded-full bg-gold" style={{ width: `${(row.value / maxValue) * 100}%` }} />
+              </div>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <p className="text-xs text-paper-dim">No recorded {label.toLowerCase()} in the current match data.</p>
+      )}
+    </section>
+  );
+}
+
+function ArticleAssistVisualizations({ mode = "opta" }) {
+  const matches = allMatches.filter((match) => match.team && match.date);
+  const sumAssists = (items) => items.reduce((total, match) => total + (Number.isFinite(match.assists) ? match.assists : 0), 0);
+  const groupMatches = (key) => {
+    const grouped = new Map();
+    matches.forEach((match) => {
+      const value = match[key];
+      if (!value) return;
+      grouped.set(value, (grouped.get(value) || 0) + (Number.isFinite(match.assists) ? match.assists : 0));
+    });
+    return [...grouped.entries()]
+      .filter(([, value]) => value > 0)
+      .map(([label, value]) => ({ label, value }))
+      .sort((a, b) => b.value - a.value);
+  };
+  const optaTotal = sumAssists(matches);
+  const nonOptaEvents = matches.flatMap((match) =>
+    (match.assistEvents || [])
+      .filter((event) => event.optaAssist === false)
+      .map((event) => ({ ...event, team: match.team, season: match.season, competition: match.competition }))
+  );
+  const nonOptaTotal = nonOptaEvents.length;
+
+  if (mode === "discrepancy") {
+    const groupEvents = (key) => {
+      const grouped = new Map();
+      nonOptaEvents.forEach((event) => {
+        const value = event[key];
+        if (value) grouped.set(value, (grouped.get(value) || 0) + 1);
+      });
+      return [...grouped.entries()]
+        .map(([label, value]) => ({ label, value }))
+        .sort((a, b) => b.value - a.value);
+    };
+
+    return (
+      <div className="my-8 space-y-4">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {[
+            ["Opta-defined assists", optaTotal],
+            ["Documented non-Opta contributions", nonOptaTotal],
+            ["Combined documented contributions", optaTotal + nonOptaTotal]
+          ].map(([label, value]) => (
+            <div key={label} className="rounded-xl border border-line bg-pitch-raised p-4">
+              <p className="font-display text-2xl font-semibold tabular-nums text-paper">{value}</p>
+              <p className="mt-1 font-mono text-[10px] uppercase tracking-wider text-paper-dim">{label}</p>
+            </div>
+          ))}
+        </div>
+        <ArticleAssistBarChart
+          title="Documented non-Opta contributions by team"
+          description="These are additional contributions explicitly marked as non-Opta in the archive's match data. They are not included in the Opta-defined assist total."
+          rows={groupEvents("team")}
+          label="Non-Opta contributions"
+        />
+        <p className="text-xs leading-relaxed text-paper-dim">
+          The combined figure is the sum of Opta-defined assists and non-Opta contributions currently documented in the archive. It is not a universal career-assist total or a claim that every provider would count these events.
+        </p>
+      </div>
+    );
+  }
+
+  const distribution = new Map();
+  matches.forEach((match) => {
+    const count = Number.isFinite(match.assists) ? match.assists : 0;
+    if (count > 0) {
+      const label = count >= 3 ? "3+ assists" : `${count} assist${count === 1 ? "" : "s"}`;
+      distribution.set(label, (distribution.get(label) || 0) + 1);
+    }
+  });
+  const distributionOrder = ["1 assist", "2 assists", "3+ assists"];
+  const distributionRows = distributionOrder
+    .filter((label) => distribution.has(label))
+    .map((label) => ({ label, value: distribution.get(label) }));
+
+  return (
+    <div className="my-8 grid gap-4 md:grid-cols-2">
+      <ArticleAssistBarChart title="Assists by team" description="Opta-defined assists recorded across club and international matches." rows={groupMatches("team")} />
+      <ArticleAssistBarChart title="Assists by season" description="Season-by-season distribution of Opta-defined assists." rows={groupMatches("season")} />
+      <ArticleAssistBarChart title="Assists by competition" description="Competitions with at least one recorded Opta-defined assist." rows={groupMatches("competition")} />
+      <ArticleAssistBarChart title="Assists per match" description="Number of appearances in which Ronaldo recorded one, two, or three or more assists." rows={distributionRows} label="Assists" />
+      <p className="text-xs leading-relaxed text-paper-dim md:col-span-2">
+        These visualizations are calculated directly from the archive's match records. Adding or updating a match entry automatically updates the relevant totals and distributions.
+      </p>
+    </div>
+  );
+}
+
 function ArticleBlock({ block }) {
   if (block.type === "scoreline") {
     return (
@@ -375,7 +495,7 @@ function ArticleBlock({ block }) {
 
   if (block.type === "quote") {
     return (
-      <blockquote className="my-6 border-l-2 border-gold pl-4 font-display text-xl text-gold">
+      <blockquote className={`my-6 border-l-2 border-gold pl-4 font-display text-xl ${block.color === "paper" ? "text-paper" : "text-gold"}`}>
         {block.text}
       </blockquote>
     );
