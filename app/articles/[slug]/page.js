@@ -329,95 +329,123 @@ function ArticleCompetitionStats({ team, competition, season }) {
 }
 
 
-function ArticleAssistBarChart({ title, description, rows, label = "Assists" }) {
-  const maxValue = Math.max(...rows.map((row) => row.value), 1);
+function ArticleAssistBarChart({ title, description, rows, orientation = "horizontal", stacked = false }) {
+  const maxValue = Math.max(...rows.map((row) => stacked ? row.opta + row.nonOpta : row.value), 1);
+
+  if (orientation === "vertical") {
+    return (
+      <section className="my-6 rounded-xl border border-line bg-pitch-raised/60 p-4 sm:p-5">
+        <div className="mb-5">
+          <h3 className="font-display text-base font-semibold text-paper">{title}</h3>
+          {description && <p className="mt-1 text-xs leading-relaxed text-paper-dim">{description}</p>}
+        </div>
+        <div className="flex h-64 items-end gap-2 overflow-x-auto border-b border-line pb-2">
+          {rows.map((row) => {
+            const total = stacked ? row.opta + row.nonOpta : row.value;
+            const optaHeight = (row.opta / maxValue) * 100;
+            const nonOptaHeight = (row.nonOpta / maxValue) * 100;
+            return (
+              <div key={row.label} className="flex h-full min-w-[42px] flex-1 flex-col items-center justify-end gap-2">
+                <span className="data-mono text-[10px] text-paper">{total}</span>
+                <div className="flex h-[78%] w-full max-w-12 flex-col justify-end overflow-hidden rounded-t-sm bg-pitch">
+                  {stacked ? (
+                    <>
+                      {row.nonOpta > 0 && <div className="w-full bg-gold-bright" style={{ height: \`\${nonOptaHeight}%\` }} />}
+                      {row.opta > 0 && <div className="w-full bg-turf-bright" style={{ height: \`\${optaHeight}%\` }} />}
+                    </>
+                  ) : (
+                    <div className="w-full rounded-t-sm bg-gold" style={{ height: \`\${(total / maxValue) * 100}%\` }} />
+                  )}
+                </div>
+                <span className="max-w-full truncate text-[10px] text-paper-dim" title={row.label}>{row.label}</span>
+              </div>
+            );
+          })}
+        </div>
+        {stacked && (
+          <div className="mt-3 flex flex-wrap gap-4 text-[10px] text-paper-dim">
+            <span className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-sm bg-turf-bright" /> Opta assists</span>
+            <span className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-sm bg-gold-bright" /> Non-Opta contributions</span>
+          </div>
+        )}
+      </section>
+    );
+  }
 
   return (
-    <section className="rounded-xl border border-line bg-pitch-raised/60 p-4 sm:p-5">
+    <section className="my-6 rounded-xl border border-line bg-pitch-raised/60 p-4 sm:p-5">
       <div className="mb-4">
         <h3 className="font-display text-base font-semibold text-paper">{title}</h3>
         {description && <p className="mt-1 text-xs leading-relaxed text-paper-dim">{description}</p>}
       </div>
       {rows.length ? (
         <div className="space-y-3">
-          {rows.map((row) => (
-            <div key={row.label}>
-              <div className="mb-1 flex items-center justify-between gap-3 text-xs">
-                <span className="min-w-0 truncate text-paper-dim">{row.label}</span>
-                <span className="data-mono shrink-0 font-medium text-paper">{row.value}</span>
+          {rows.map((row) => {
+            const total = stacked ? row.opta + row.nonOpta : row.value;
+            return (
+              <div key={row.label}>
+                <div className="mb-1 flex items-center justify-between gap-3 text-xs">
+                  <span className="min-w-0 truncate text-paper-dim">{row.label}</span>
+                  <span className="data-mono shrink-0 font-medium text-paper">{total}</span>
+                </div>
+                <div className="flex h-3 overflow-hidden rounded-full bg-pitch">
+                  {stacked ? (
+                    <>
+                      <div className="h-full bg-turf-bright" style={{ width: \`\${(row.opta / maxValue) * 100}%\` }} />
+                      <div className="h-full bg-gold-bright" style={{ width: \`\${(row.nonOpta / maxValue) * 100}%\` }} />
+                    </>
+                  ) : (
+                    <div className="h-full rounded-full bg-gold" style={{ width: \`\${(total / maxValue) * 100}%\` }} />
+                  )}
+                </div>
               </div>
-              <div className="h-2 overflow-hidden rounded-full bg-pitch">
-                <div className="h-full rounded-full bg-gold" style={{ width: `${(row.value / maxValue) * 100}%` }} />
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
-      ) : (
-        <p className="text-xs text-paper-dim">No recorded {label.toLowerCase()} in the current match data.</p>
+      ) : <p className="text-xs text-paper-dim">No recorded assists in the current match data.</p>}
+      {stacked && (
+        <div className="mt-4 flex flex-wrap gap-4 text-[10px] text-paper-dim">
+          <span className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-sm bg-turf-bright" /> Opta assists</span>
+          <span className="flex items-center gap-2"><span className="h-2.5 w-2.5 rounded-sm bg-gold-bright" /> Non-Opta contributions</span>
+        </div>
       )}
     </section>
   );
 }
 
-function ArticleAssistVisualizations({ mode = "opta" }) {
+function ArticleAssistVisualizations({ mode = "opta", chart = "team" }) {
   const matches = allMatches.filter((match) => match.team && match.date);
   const sumAssists = (items) => items.reduce((total, match) => total + (Number.isFinite(match.assists) ? match.assists : 0), 0);
-  const groupMatches = (key) => {
+  const groupedRows = (key, includeNonOpta = false) => {
     const grouped = new Map();
     matches.forEach((match) => {
-      const value = match[key];
-      if (!value) return;
-      grouped.set(value, (grouped.get(value) || 0) + (Number.isFinite(match.assists) ? match.assists : 0));
+      const label = match[key];
+      if (!label) return;
+      const current = grouped.get(label) || { label, opta: 0, nonOpta: 0, value: 0 };
+      current.opta += Number.isFinite(match.assists) ? match.assists : 0;
+      current.nonOpta += (match.assistEvents || []).filter((event) => event.optaAssist === false).length;
+      current.value += Number.isFinite(match.assists) ? match.assists : 0;
+      grouped.set(label, current);
     });
-    return [...grouped.entries()]
-      .filter(([, value]) => value > 0)
-      .map(([label, value]) => ({ label, value }))
-      .sort((a, b) => b.value - a.value);
+    return [...grouped.values()]
+      .filter((row) => includeNonOpta ? row.opta + row.nonOpta > 0 : row.value > 0)
+      .sort((a, b) => (includeNonOpta ? b.opta + b.nonOpta - (a.opta + a.nonOpta) : b.value - a.value));
   };
   const optaTotal = sumAssists(matches);
-  const nonOptaEvents = matches.flatMap((match) =>
-    (match.assistEvents || [])
-      .filter((event) => event.optaAssist === false)
-      .map((event) => ({ ...event, team: match.team, season: match.season, competition: match.competition }))
-  );
-  const nonOptaTotal = nonOptaEvents.length;
+  const nonOptaTotal = matches.reduce((total, match) => total + (match.assistEvents || []).filter((event) => event.optaAssist === false).length, 0);
 
   if (mode === "discrepancy") {
-    const groupEvents = (key) => {
-      const grouped = new Map();
-      nonOptaEvents.forEach((event) => {
-        const value = event[key];
-        if (value) grouped.set(value, (grouped.get(value) || 0) + 1);
-      });
-      return [...grouped.entries()]
-        .map(([label, value]) => ({ label, value }))
-        .sort((a, b) => b.value - a.value);
-    };
-
+    const rows = groupedRows(chart === "season" ? "season" : "team", true);
     return (
-      <div className="my-8 space-y-4">
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-          {[
-            ["Opta-defined assists", optaTotal],
-            ["Documented non-Opta contributions", nonOptaTotal],
-            ["Combined documented contributions", optaTotal + nonOptaTotal]
-          ].map(([label, value]) => (
-            <div key={label} className="rounded-xl border border-line bg-pitch-raised p-4">
-              <p className="font-display text-2xl font-semibold tabular-nums text-paper">{value}</p>
-              <p className="mt-1 font-mono text-[10px] uppercase tracking-wider text-paper-dim">{label}</p>
-            </div>
-          ))}
-        </div>
-        <ArticleAssistBarChart
-          title="Documented non-Opta contributions by team"
-          description="These are additional contributions explicitly marked as non-Opta in the archive's match data. They are not included in the Opta-defined assist total."
-          rows={groupEvents("team")}
-          label="Non-Opta contributions"
-        />
-        <p className="text-xs leading-relaxed text-paper-dim">
-          The combined figure is the sum of Opta-defined assists and non-Opta contributions currently documented in the archive. It is not a universal career-assist total or a claim that every provider would count these events.
-        </p>
-      </div>
+      <ArticleAssistBarChart
+        title={chart === "season" ? "Total assists by season" : "Total assists by team"}
+        description={chart === "season"
+          ? "Each season combines Opta-defined assists with separately documented non-Opta contributions."
+          : "Each team combines Opta-defined assists with separately documented non-Opta contributions."}
+        rows={rows}
+        orientation="horizontal"
+        stacked
+      />
     );
   }
 
@@ -425,7 +453,7 @@ function ArticleAssistVisualizations({ mode = "opta" }) {
   matches.forEach((match) => {
     const count = Number.isFinite(match.assists) ? match.assists : 0;
     if (count > 0) {
-      const label = count >= 3 ? "3+ assists" : `${count} assist${count === 1 ? "" : "s"}`;
+      const label = count >= 3 ? "3+ assists" : \`\${count} assist\${count === 1 ? "" : "s"}\`;
       distribution.set(label, (distribution.get(label) || 0) + 1);
     }
   });
@@ -434,16 +462,20 @@ function ArticleAssistVisualizations({ mode = "opta" }) {
     .filter((label) => distribution.has(label))
     .map((label) => ({ label, value: distribution.get(label) }));
 
+  const config = {
+    team: { title: "Assists by team", description: "Opta-defined assists recorded across Ronaldo's clubs and Portugal.", rows: groupedRows("team"), orientation: "horizontal" },
+    season: { title: "Assists by season", description: "Season-by-season distribution of Opta-defined assists.", rows: groupedRows("season"), orientation: "vertical" },
+    competition: { title: "Assists by competition", description: "Competitions with at least one recorded Opta-defined assist.", rows: groupedRows("competition"), orientation: "vertical" },
+    distribution: { title: "Assists per match", description: "Appearances in which Ronaldo recorded one, two, or three or more Opta-defined assists.", rows: distributionRows, orientation: "horizontal" }
+  }[chart] || { title: "Assists by team", rows: groupedRows("team"), orientation: "horizontal" };
+
   return (
-    <div className="my-8 grid gap-4 md:grid-cols-2">
-      <ArticleAssistBarChart title="Assists by team" description="Opta-defined assists recorded across club and international matches." rows={groupMatches("team")} />
-      <ArticleAssistBarChart title="Assists by season" description="Season-by-season distribution of Opta-defined assists." rows={groupMatches("season")} />
-      <ArticleAssistBarChart title="Assists by competition" description="Competitions with at least one recorded Opta-defined assist." rows={groupMatches("competition")} />
-      <ArticleAssistBarChart title="Assists per match" description="Number of appearances in which Ronaldo recorded one, two, or three or more assists." rows={distributionRows} label="Assists" />
-      <p className="text-xs leading-relaxed text-paper-dim md:col-span-2">
-        These visualizations are calculated directly from the archive's match records. Adding or updating a match entry automatically updates the relevant totals and distributions.
-      </p>
-    </div>
+    <ArticleAssistBarChart
+      title={config.title}
+      description={config.description}
+      rows={config.rows}
+      orientation={config.orientation}
+    />
   );
 }
 
