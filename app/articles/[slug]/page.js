@@ -350,11 +350,11 @@ function ArticleAssistBarChart({ title, description, rows, orientation = "horizo
                 <div className="flex h-[78%] w-full max-w-12 flex-col justify-end overflow-hidden rounded-t-sm bg-pitch">
                   {stacked ? (
                     <>
-                      {row.nonOpta > 0 && <div className="w-full bg-gold-bright" style={{ height: \`\${nonOptaHeight}%\` }} />}
-                      {row.opta > 0 && <div className="w-full bg-turf-bright" style={{ height: \`\${optaHeight}%\` }} />}
+                      {row.nonOpta > 0 && <div className="w-full bg-gold-bright" style={{ height: `${nonOptaHeight}%` }} />}
+                      {row.opta > 0 && <div className="w-full bg-turf-bright" style={{ height: `${optaHeight}%` }} />}
                     </>
                   ) : (
-                    <div className="w-full rounded-t-sm bg-gold" style={{ height: \`\${(total / maxValue) * 100}%\` }} />
+                    <div className="w-full rounded-t-sm bg-gold" style={{ height: `${(total / maxValue) * 100}%` }} />
                   )}
                 </div>
                 <span className="max-w-full truncate text-[10px] text-paper-dim" title={row.label}>{row.label}</span>
@@ -391,11 +391,11 @@ function ArticleAssistBarChart({ title, description, rows, orientation = "horizo
                 <div className="flex h-3 overflow-hidden rounded-full bg-pitch">
                   {stacked ? (
                     <>
-                      <div className="h-full bg-turf-bright" style={{ width: \`\${(row.opta / maxValue) * 100}%\` }} />
-                      <div className="h-full bg-gold-bright" style={{ width: \`\${(row.nonOpta / maxValue) * 100}%\` }} />
+                      <div className="h-full bg-turf-bright" style={{ width: `${(row.opta / maxValue) * 100}%` }} />
+                      <div className="h-full bg-gold-bright" style={{ width: `${(row.nonOpta / maxValue) * 100}%` }} />
                     </>
                   ) : (
-                    <div className="h-full rounded-full bg-gold" style={{ width: \`\${(total / maxValue) * 100}%\` }} />
+                    <div className="h-full rounded-full bg-gold" style={{ width: `${(total / maxValue) * 100}%` }} />
                   )}
                 </div>
               </div>
@@ -453,7 +453,7 @@ function ArticleAssistVisualizations({ mode = "opta", chart = "team" }) {
   matches.forEach((match) => {
     const count = Number.isFinite(match.assists) ? match.assists : 0;
     if (count > 0) {
-      const label = count >= 3 ? "3+ assists" : \`\${count} assist\${count === 1 ? "" : "s"}\`;
+      const label = count >= 3 ? "3+ assists" : `${count} assist${count === 1 ? "" : "s"}`;
       distribution.set(label, (distribution.get(label) || 0) + 1);
     }
   });
@@ -499,7 +499,7 @@ function ArticleBlock({ block }) {
   }
 
   if (block.type === "assistVisualizations") {
-    return <ArticleAssistVisualizations mode={block.mode} />;
+    return <ArticleAssistVisualizations mode={block.mode} chart={block.chart} />;
   }
 
   if (block.type === "table") {
