@@ -20,15 +20,15 @@
       "shots": 3,
       "shotsOnTarget": 2,
       "keyPasses": 1,
-      "bigChancesCreated": null,
-      "successfulDribbles": null,
+      "bigChancesCreated": 0,
+      "successfulDribbles": 0,
       "aerialDuelsWon": 1,
-      "freeKickAttempts": null,
-      "accurateThroughballs": null,
+      "freeKickAttempts": 0,
+      "accurateThroughballs": 0,
       "xG": 0.58,
       "xA": 0.02,
       "rating": 7.6,
-      "motm": null
+      "motm": false
     },
     "hasMatchComp": false,
     "matchCompUrl": "",
@@ -42,7 +42,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Joao Félix",
-        "gameState": "Equalizer"
+        "gameState": "Equalizer",
+        "minute": "58"
       }
     ],
     "assistEvents": [
@@ -50,7 +51,8 @@
         "id": "ronaldo-assist-262",
         "assistNumber": 262,
         "assistedPlayer": "Samu Costa",
-        "optaAssist": true
+        "optaAssist": true,
+        "minute": "84"
       }
     ]
   },
@@ -73,17 +75,17 @@
     "redCard": null,
     "stats": {
       "shots": 3,
-      "shotsOnTarget": null,
-      "keyPasses": null,
-      "bigChancesCreated": null,
-      "successfulDribbles": null,
+      "shotsOnTarget": 0,
+      "keyPasses": 0,
+      "bigChancesCreated": 0,
+      "successfulDribbles": 0,
       "aerialDuelsWon": 2,
-      "freeKickAttempts": null,
-      "accurateThroughballs": null,
+      "freeKickAttempts": 0,
+      "accurateThroughballs": 0,
       "xG": 1.01,
       "xA": 0.04,
       "rating": 5.6,
-      "motm": null
+      "motm": false
     },
     "hasMatchComp": false,
     "matchCompUrl": "",
