@@ -35,7 +35,7 @@
     "category": "World Record",
     "club": "",
     "status": "Current",
-    "period": "20 August 2003–",
+    "period": "20 August 2003–2026",
     "brokenBy": "",
     "notes": "234 caps for Portugal"
   },
@@ -45,7 +45,7 @@
     "category": "World Record",
     "club": "",
     "status": "Current",
-    "period": "12 June 2004–",
+    "period": "12 June 2004–2026",
     "brokenBy": "",
     "notes": "146 international goals"
   },
@@ -55,7 +55,7 @@
     "category": "World Record",
     "club": "",
     "status": "Current",
-    "period": "2004–",
+    "period": "2004–2026",
     "brokenBy": "",
     "notes": "41 goals in World Cup qualifying matches"
   },
@@ -125,7 +125,7 @@
     "category": "World Record",
     "club": "",
     "status": "Current",
-    "period": "2004–2022",
+    "period": "2004–2026",
     "brokenBy": "",
     "notes": "Scored at twelve consecutive major international tournaments from UEFA EURO 2004 through the 2026 FIFA World Cup."
   },
@@ -135,7 +135,7 @@
     "category": "World Record",
     "club": "",
     "status": "Current",
-    "period": "2004–",
+    "period": "2004–2026",
     "brokenBy": "",
     "notes": "Scored against 49 different national teams, including Uzbekistan at the 2026 FIFA World Cup."
   },
@@ -535,7 +535,7 @@
     "category": "European Record",
     "club": "",
     "status": "Current",
-    "period": "2006–",
+    "period": "2006–2026",
     "brokenBy": "",
     "notes": "41 goals"
   },
@@ -615,7 +615,7 @@
     "category": "European Record",
     "club": "",
     "status": "Current",
-    "period": "2006–",
+    "period": "2006–2026",
     "brokenBy": "",
     "notes": "64 goals"
   },
@@ -843,26 +843,26 @@
     "id": "most-goals-single-saudi-pro-league-season",
     "name": "Most goals scored in a single Saudi Pro League season",
     "category": "Saudi Record",
-    "club": "",
+    "club": "Al Nassr",
     "status": "Current",
     "period": "2023–24",
     "brokenBy": "",
-    "notes": "35 goals"
+    "notes": "35 goals for Al Nassr in 2023–24, setting the Saudi Pro League single-season scoring record."
   },
   {
     "id": "most-international-caps-as-captain-portugal",
     "name": "Most international caps as captain",
-    "category": "Portuguese Record",
+    "category": "Portugal National Team Record",
     "club": "",
     "status": "Current",
-    "period": "6 February 2007–",
+    "period": "6 February 2007–2026",
     "brokenBy": "",
     "notes": "153 caps"
   },
   {
     "id": "most-recorded-assists-portugal-national-team",
     "name": "Most recorded assists for the Portugal national team",
-    "category": "Portuguese Record",
+    "category": "Portugal National Team Record",
     "club": "",
     "status": "Current",
     "period": "",
@@ -872,7 +872,7 @@
   {
     "id": "most-goals-calendar-year-portugal-national-team",
     "name": "Most goals scored in a calendar year for the Portugal national team",
-    "category": "Portuguese Record",
+    "category": "Portugal National Team Record",
     "club": "",
     "status": "Current",
     "period": "2019",
@@ -882,17 +882,17 @@
   {
     "id": "most-matches-played-world-cup-finals-portugal",
     "name": "Most matches played in World Cup finals",
-    "category": "Portuguese Record",
+    "category": "Portugal National Team Record",
     "club": "",
     "status": "Current",
-    "period": "2006–2022",
+    "period": "2006–2026",
     "brokenBy": "",
     "notes": "22 matches"
   },
   {
     "id": "youngest-player-reach-100-caps-portugal",
     "name": "Youngest player to reach 100 caps",
-    "category": "Portuguese Record",
+    "category": "Portugal National Team Record",
     "club": "",
     "status": "Current",
     "period": "16 October 2012",
@@ -1210,16 +1210,6 @@
     "notes": "Won the Premier League Golden Boot, Premier League Player of the Season, PFA Players' Player of the Year, FWA Footballer of the Year, European Golden Shoe, UEFA Club Footballer of the Year, FIFA World Player of the Year, and Ballon d'Or."
   },
   {
-    "id": "first-premier-league-player-puskas-award",
-    "name": "First Premier League player to win the FIFA Puskás Award",
-    "category": "Club Record",
-    "club": "Manchester United",
-    "status": "Current",
-    "period": "2009",
-    "brokenBy": "",
-    "notes": "Won the inaugural FIFA Puskás Award for his long-range goal against Porto while playing for Manchester United."
-  },
-  {
     "id": "most-premier-league-player-of-season-awards-man-utd",
     "name": "Most Premier League Player of the Season awards by a Manchester United player: 2 (shared with Nemanja Vidić)",
     "category": "Club Record",
@@ -1248,16 +1238,6 @@
     "period": "2008",
     "brokenBy": "",
     "notes": "Won the FIFA World Player of the Year award in 2008 while playing for Manchester United."
-  },
-  {
-    "id": "only-manchester-united-player-puskas-award",
-    "name": "Only Manchester United player to win the FIFA Puskás Award",
-    "category": "Club Record",
-    "club": "Manchester United",
-    "status": "Current",
-    "period": "2009",
-    "brokenBy": "",
-    "notes": "Won the inaugural FIFA Puskás Award in 2009 for his long-range goal against Porto while playing for Manchester United."
   },
   {
     "id": "oldest-manchester-united-player-premier-league-hat-trick",
@@ -1348,5 +1328,15 @@
     "period": "2003–2021",
     "brokenBy": "",
     "notes": "Completed the achievement after winning the Coppa Italia with Juventus in May 2021, having already won major domestic trophies with Manchester United and Real Madrid."
+  },
+  {
+    "id": "al-nassr-most-saudi-pro-league-goals",
+    "name": "Al Nassr's all-time leading goalscorer in the Saudi Pro League era",
+    "category": "Club Record",
+    "club": "Al Nassr",
+    "status": "Current",
+    "period": "28 August 2026–",
+    "brokenBy": "",
+    "notes": ""
   }
 ]
