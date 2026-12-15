@@ -2128,7 +2128,15 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=GRa1xp0kjIY",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/real-madrid-atletico-de-madrid-liga-1-division-2010-2011",
-    "assistEvents": []
+    "assistEvents": [
+      {
+        "id": "ronaldo-assist-2010-11-07-19",
+        "minute": "19",
+        "assistedPlayer": "Mesut Ozil",
+        "optaAssist": false,
+        "assistClarification": "Free kick won"
+      }
+    ]
   },
   {
     "id": "2010-11-03",
