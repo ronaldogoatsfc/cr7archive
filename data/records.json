@@ -1338,5 +1338,35 @@
     "period": "28 August 2026–",
     "brokenBy": "",
     "notes": ""
+  },
+  {
+    "id": "most-goal-contributions-single-saudi-pro-league-season",
+    "name": "Most goal contributions in a single Saudi Pro League season",
+    "category": "Saudi Record",
+    "club": "Al Nassr",
+    "status": "Current",
+    "period": "2023–24",
+    "brokenBy": "",
+    "notes": "46 goal contributions (35 goals and 11 assists) in 31 appearances."
+  },
+  {
+    "id": "highest-scoring-european-player-al-nassr-history",
+    "name": "Highest-scoring European player in Al Nassr history",
+    "category": "Club Record",
+    "club": "Al Nassr",
+    "status": "Current",
+    "period": "2023–2026",
+    "brokenBy": "",
+    "notes": "142 goals in all competitions as of 12 December 2026."
+  },
+  {
+    "id": "most-goals-riyadh-derbies-saudi-pro-league",
+    "name": "Most goals scored in Riyadh derbies in the Saudi Pro League professional era",
+    "category": "Saudi Record",
+    "club": "Al Nassr",
+    "status": "Current",
+    "period": "2023–2026",
+    "brokenBy": "",
+    "notes": "16 goals, according to Opta statistics reported in 2026."
   }
 ]
