@@ -39,6 +39,8 @@ function getDynamicRecordNotes(record) {
       return `${goalsAfterAge(matches, 30).toLocaleString("en-US")} goals scored after turning 30 years old`;
     case "most-mens-international-goals-scored":
       return `${countGoals(matches, (match) => match.team === "Portugal").toLocaleString("en-US")} international goals`;
+    case "al-nassr-most-saudi-pro-league-goals":
+      return `${countGoals(matches, (match) => match.team === "Al Nassr" && match.competition === "Saudi Pro League").toLocaleString("en-US")} Saudi Pro League goals`;
     case "real-madrid-all-time-top-goalscorer":
       return `${countGoals(matches, (match) => match.team === "Real Madrid").toLocaleString("en-US")} goals`;
     case "most-goals-uefa-champions-league":
@@ -77,7 +79,7 @@ const CATEGORY_ORDER = [
   "Spanish Record",
   "Italian Record",
   "Saudi Record",
-  "Portuguese Record",
+  "Portugal National Team Record",
   "Club Record",
   "Former Record",
 ];
@@ -183,7 +185,7 @@ export default function RecordsPage() {
   const [filters, setFilters] = useState(DEFAULT_FILTERS);
 
   const categories = useMemo(() => getUniqueValues(records, "category"), []);
-  const clubs = useMemo(() => getUniqueValues(records, "club"), []);
+  const clubs = useMemo(() => getUniqueValues(records, "club").filter(Boolean), []);
 
   const recordsWithLiveCounts = useMemo(
     () =>
@@ -214,6 +216,9 @@ export default function RecordsPage() {
       <h1 className="mt-2 font-display text-4xl font-semibold text-paper">
         Career milestones & standout numbers
       </h1>
+      <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-paper-dim/70">
+        Updated 12/15/2026
+      </p>
       <p className="mt-2 max-w-2xl text-paper-dim">
         Filter by category or club. Records are organized by record level,
         with currently held and previously held records kept separate.
