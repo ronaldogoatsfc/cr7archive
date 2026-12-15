@@ -88,10 +88,24 @@ export default function AboutPage() {
         </h3>
 
         <p>
-          Goals and assists are classified primarily according to{" "}
-          <span className="text-paper">Opta</span>&apos;s definitions. However,
-          this does not necessarily mean that other providers&apos;
-          classifications are incorrect.
+          The archive is a secondary reference that relays and organizes
+          statistical information from external providers; it is not the
+          original source of the underlying statistics. The primary statistical
+          figures displayed throughout the site follow{" "}
+          <span className="text-paper">Opta</span>&apos;s data wherever
+          available. Opta is used as the common reference point to keep totals
+          and match-level figures consistent across the archive, rather than
+          mixing different providers&apos; statistical counts.
+        </p>
+
+        <p>
+          Other information that falls outside Opta&apos;s classifications is
+          identified separately as secondary information. For example,
+          non-Opta assists may be documented in match details for context, but
+          they are not included in the archive&apos;s Opta-based assist totals.
+          These additional events are kept distinct so that readers can see
+          the broader context without changing the standardized statistical
+          totals.
         </p>
 
         <p>
