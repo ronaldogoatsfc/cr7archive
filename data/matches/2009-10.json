@@ -1498,7 +1498,7 @@
     "scoreAgainst": 1,
     "minutesPlayed": 90,
     "goals": 2,
-    "assists": 1,
+    "assists": 0,
     "yellowCard": null,
     "redCard": null,
     "stats": {
@@ -1541,10 +1541,9 @@
     "assistEvents": [
       {
         "id": "ronaldo-assist-70",
-        "assistNumber": 70,
         "minute": "60",
         "assistedPlayer": "Raúl Albiol",
-        "optaAssist": true
+        "optaAssist": false
       }
     ]
   },
