@@ -892,10 +892,10 @@ function MatchDetail({ match }) {
             {match.statsStatus === "unofficial" && match.statsSource === "manual" && (
               <div className="rounded-lg border border-orange-400/60 bg-orange-400/10 px-3 py-2">
                 <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-orange-300">
-                  Unofficial Match Data *
+                  Unofficial Match Data
                 </p>
                 <p className="mt-1 text-xs leading-5 text-paper-dim">
-                  * Manually recorded from available footage; not verified by an official statistical provider. Orange values marked with an asterisk are unofficial.
+                  * Manually recorded from available footage; not verified by an official statistical provider. Orange values are unofficial.
                 </p>
               </div>
             )}
@@ -939,7 +939,7 @@ function MatchDetail({ match }) {
                       {fields.map((field) => (
                         <div key={field.key} className="flex items-start justify-between gap-2">
                           <dt className="min-w-0 text-xs leading-5 text-paper-dim">{field.label}</dt>
-                          <dd className={`data-mono shrink-0 pr-2 text-sm font-medium ${match.statsStatus === "unofficial" && match.statsSource === "manual" ? "text-orange-300" : "text-paper"}`}>{field.value}{match.statsStatus === "unofficial" && match.statsSource === "manual" ? "*" : ""}</dd>
+                          <dd className={`data-mono shrink-0 pr-2 text-sm font-medium ${match.statsStatus === "unofficial" && match.statsSource === "manual" ? "text-orange-300" : "text-paper"}`}>{field.value}</dd>
                         </div>
                       ))}
                     </dl>
