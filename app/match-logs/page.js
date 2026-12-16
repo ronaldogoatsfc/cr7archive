@@ -890,16 +890,16 @@ function MatchDetail({ match }) {
         {hasStats ? (
           <div className="space-y-3">
             {match.statsStatus === "unofficial" && match.statsSource === "manual" && (
-              <div className="rounded-lg border border-gold/50 bg-gold/10 px-3 py-2">
-                <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-gold">
-                  Unofficial Match Data
+              <div className="rounded-lg border border-orange-400/60 bg-orange-400/10 px-3 py-2">
+                <p className="font-mono text-[10px] font-bold uppercase tracking-widest text-orange-300">
+                  Unofficial Match Data *
                 </p>
                 <p className="mt-1 text-xs leading-5 text-paper-dim">
-                  Manually recorded independently from available footage; not verified by an official statistical provider.
+                  * Manually recorded from available footage; not verified by an official statistical provider. Orange values marked with an asterisk are unofficial.
                 </p>
               </div>
             )}
-            <div className="rounded-xl border border-line/70 bg-pitch-raised p-3 sm:p-4">
+            <div className={`rounded-xl border p-3 sm:p-4 ${match.statsStatus === "unofficial" && match.statsSource === "manual" ? "border-orange-400/70 bg-orange-400/10" : "border-line/70 bg-pitch-raised"}`}>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-0">
               {STAT_GROUPS.map((group, index) => {
                 const fields = group.fields
@@ -939,7 +939,7 @@ function MatchDetail({ match }) {
                       {fields.map((field) => (
                         <div key={field.key} className="flex items-start justify-between gap-2">
                           <dt className="min-w-0 text-xs leading-5 text-paper-dim">{field.label}</dt>
-                          <dd className="data-mono shrink-0 pr-2 text-sm font-medium text-paper">{field.value}</dd>
+                          <dd className={`data-mono shrink-0 pr-2 text-sm font-medium ${match.statsStatus === "unofficial" && match.statsSource === "manual" ? "text-orange-300" : "text-paper"}`}>{field.value}{match.statsStatus === "unofficial" && match.statsSource === "manual" ? "*" : ""}</dd>
                         </div>
                       ))}
                     </dl>
