@@ -2091,14 +2091,7 @@
         "goalkeeper": "Dani Hernández"
       }
     ],
-    "assistEvents": [],
-    "stats": {
-      "shots": 7,
-      "shotsOnTarget": 2,
-      "successfulDribbles": 1
-    },
-    "statsSource": "manual",
-    "statsStatus": "unofficial"
+    "assistEvents": []
   },
   {
     "id": "2010-11-07",
