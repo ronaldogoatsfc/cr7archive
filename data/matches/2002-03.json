@@ -68,7 +68,12 @@
     "opponent_formation": "4-3-1-2",
     "teamManager": "László Bölöni",
     "opponent_manager": "Ljubiša Tumbaković",
-    "matchNote": "Cristiano Ronaldo made his European competition debut, entering at halftime for Pedro Barbosa. Sporting lost 1–3 in the first leg."
+    "matchNote": "Cristiano Ronaldo made his European competition debut, entering at halftime for Pedro Barbosa. Sporting lost 1–3 in the first leg.",
+    "stats": {
+      "shots": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2002-09-29",
@@ -130,7 +135,14 @@
     "opponent_starting_xi": "Radiša Ilić | Nenad Mišković, Branko Savić, Milan Stojanoski, Igor Duljaj | Goran Trobok, Ajazdin Nuhi, Saša Ilić, Ivica Iliev* | Danko Lazović**, Andrija Delibašić***",
     "opponent_team_subs": "*Damir Čakar, **Miladin Bečanović, ***Dejan Živković",
     "opponent_formation": "4-4-2 Diamond",
-    "opponent_manager": "Ljubiša Tumbaković"
+    "opponent_manager": "Ljubiša Tumbaković",
+    "stats": {
+      "shots": 1,
+      "successfulDribbles": 3,
+      "keyPasses": 2
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2002-10-07",
@@ -175,7 +187,15 @@
         "goalkeeper": "João Ricardo"
       }
     ],
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 4,
+      "shotsOnTarget": 4,
+      "successfulDribbles": 2,
+      "keyPasses": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2002-10-20",
@@ -234,7 +254,13 @@
         "gameState": "Match winner"
       }
     ],
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 1,
+      "shotsOnTarget": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2002-11-02",
@@ -257,7 +283,14 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=oq5vdB1S7bg",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/sporting-cp-gil-vicente-primeira-liga",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 1,
+      "successfulDribbles": 2,
+      "keyPasses": 2
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2002-11-08",
@@ -287,7 +320,15 @@
         "assistedPlayer": "Mário Jardel",
         "optaAssist": true
       }
-    ]
+    ],
+    "stats": {
+      "shots": 4,
+      "shotsOnTarget": 2,
+      "successfulDribbles": 1,
+      "bigChancesCreated": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2002-11-15",
@@ -376,7 +417,14 @@
         "assistedPlayer": "Marius Niculae",
         "optaAssist": true
       }
-    ]
+    ],
+    "stats": {
+      "shots": 1,
+      "shotsOnTarget": 1,
+      "bigChancesCreated": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2002-12-07",
@@ -399,7 +447,14 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=Dpsp7-5X7TY",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/sporting-cp-sl-benfica-primeira-liga-2002-2003",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 3,
+      "shotsOnTarget": 1,
+      "successfulDribbles": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2002-12-14",
@@ -518,7 +573,13 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=9y0RrFlI1-U",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/vitoria-de-setubal-sporting-cp",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 1,
+      "shotsOnTarget": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2003-01-11",
@@ -656,7 +717,13 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=IofibGgTx_A",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/sporting-cp-boavista-fc-primeira-liga-2002-2003",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 3,
+      "shotsOnTarget": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2003-03-21",
@@ -702,7 +769,13 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=xOvgYlI8Z8I",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/sporting-cp-vitoria-de-guimaraes-primeira-liga",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 1,
+      "keyPasses": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2003-04-19",
@@ -725,7 +798,12 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=TPnfGHWUJVI",
     "hasFullMatch": false,
     "fullMatchUrl": "",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "keyPasses": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2003-04-25",
@@ -771,7 +849,13 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=gTtJs7GmmBM",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/sporting-cp-uniao-de-leiria",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "successfulDribbles": 1,
+      "keyPasses": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2003-05-17",
@@ -794,7 +878,13 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=3xAFgmlKp5M",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/cd-nacional-sporting-cp",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 1,
+      "keyPasses": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2003-05-24",
@@ -826,7 +916,14 @@
         "optaAssist": false,
         "assistClarification": "Deflected assist"
       }
-    ]
+    ],
+    "stats": {
+      "shots": 2,
+      "shotsOnTarget": 1,
+      "keyPasses": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   },
   {
     "id": "2003-06-01",
@@ -849,6 +946,11 @@
     "matchCompUrl": "https://www.youtube.com/watch?v=UM9Q7kWl2bA",
     "hasFullMatch": true,
     "fullMatchUrl": "https://footballia.net/matches/fc-porto-sporting-cp",
-    "assistEvents": []
+    "assistEvents": [],
+    "stats": {
+      "shots": 1
+    },
+    "statsSource": "manual",
+    "statsStatus": "unofficial"
   }
 ]
