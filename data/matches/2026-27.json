@@ -34,7 +34,7 @@
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
         "assistedBy": "Nawaf Bu Washl",
-        "gameState": "Put Al Nassr 3-1 ahead"
+        "gameState": "Winning by 2"
       },
       {
         "id": "ronaldo-goal-990",
@@ -44,7 +44,7 @@
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Samu Costa",
-        "gameState": "Sealed the win"
+        "gameState": "Winning by 3"
       }
     ],
     "assistEvents": []
