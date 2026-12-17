@@ -118,6 +118,62 @@ export default function AboutPage() {
         </p>
 
         <h3 className="pt-2 font-display text-xl font-semibold text-paper">
+          Detailed match statistics
+        </h3>
+
+        <p>
+          Detailed match statistics follow Opta&apos;s event definitions
+          wherever those figures are available. These statistics describe
+          individual actions during a match, and are recorded as follows:
+        </p>
+
+        <ul className="list-disc space-y-2 pl-6">
+          <li>
+            <span className="text-paper">Dribbles:</span> An attempt to beat
+            an opponent while in possession of the ball. A dribble is
+            successful when the player gets past the defender and retains
+            possession. It is unsuccessful when the defender stops the
+            attempt or the player loses control of the ball.
+          </li>
+          <li>
+            <span className="text-paper">Key passes:</span> The final pass
+            that directly leads to a teammate taking a shot that does not
+            result in a goal. If the teammate scores, the pass is recorded
+            as an assist rather than a key pass.
+          </li>
+          <li>
+            <span className="text-paper">Big chances created:</span> A pass
+            that creates a clear scoring opportunity, such as a one-on-one
+            with the goalkeeper or a close-range chance with relatively
+            little pressure. This statistic can overlap with key passes and
+            assists. If the teammate takes a shot but does not score, the
+            pass can count as both a key pass and a big chance created. If
+            the teammate scores, it counts as an assist and a big chance
+            created, not a key pass.
+          </li>
+          <li>
+            <span className="text-paper">Shots:</span> Attempts to score,
+            including goals, shots saved by the goalkeeper, blocked shots,
+            off-target attempts, and attempts that hit the woodwork.
+          </li>
+          <li>
+            <span className="text-paper">Shots on target:</span> Attempts
+            that result in a goal or would have entered the goal but are
+            saved by the goalkeeper or stopped by a last-line defender.
+            Shots that hit the woodwork without going in, ordinary blocked
+            shots, and off-target attempts are not counted as shots on
+            target.
+          </li>
+        </ul>
+
+        <p>
+          These figures are based on event classifications from statistical
+          providers, not estimates made by the archive. Definitions and
+          coverage can vary between providers, especially for historical
+          matches, so the figures shown may differ across sources.
+        </p>
+
+        <h3 className="pt-2 font-display text-xl font-semibold text-paper">
           Historical data and statistical availability
         </h3>
 
