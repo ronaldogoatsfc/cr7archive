@@ -118,13 +118,16 @@ export default function AboutPage() {
         </p>
 
         <h3 className="pt-2 font-display text-xl font-semibold text-paper">
-          Detailed match statistics
+          Unofficial detailed match statistics
         </h3>
 
         <p>
-          Detailed match statistics follow Opta&apos;s event definitions
-          wherever those figures are available. These statistics describe
-          individual actions during a match, and are recorded as follows:
+          For selected historical matches where official detailed statistics
+          are unavailable, the archive manually records selected events by
+          reviewing available match footage. These figures are unofficial
+          and are kept separate from provider-sourced statistics. The
+          following definitions explain how these manually recorded figures
+          are counted:
         </p>
 
         <ul className="list-disc space-y-2 pl-6">
