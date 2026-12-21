@@ -1,5 +1,50 @@
 [
   {
+    "id": "2026-12-20",
+    "date": "2026-12-20",
+    "season": "2026/27",
+    "team": "Al Nassr",
+    "competition": "Saudi Super Cup",
+    "stage": "Semi-final",
+    "opponent": "Al-Kholood",
+    "venue": "Neutral",
+    "result": "W",
+    "scoreFor": 2,
+    "scoreAgainst": 0,
+    "minutesPlayed": 90,
+    "goals": 0,
+    "assists": 1,
+    "yellowCard": null,
+    "redCard": null,
+    "stats": {
+      "shots": 2,
+      "shotsOnTarget": null,
+      "keyPasses": 4,
+      "bigChancesCreated": 1,
+      "successfulDribbles": null,
+      "aerialDuelsWon": null,
+      "freeKickAttempts": null,
+      "accurateThroughballs": null,
+      "xG": null,
+      "xA": null,
+      "rating": 7,
+      "motm": false
+    },
+    "hasMatchComp": false,
+    "matchCompUrl": "",
+    "hasFullMatch": false,
+    "fullMatchUrl": "",
+    "assistEvents": [
+      {
+        "id": "ronaldo-assist-263",
+        "assistNumber": 263,
+        "assistedPlayer": "Sadio Mané",
+        "optaAssist": true,
+        "minute": "38"
+      }
+    ]
+  },
+  {
     "id": "2026-12-16",
     "date": "2026-12-16",
     "season": "2026/27",
