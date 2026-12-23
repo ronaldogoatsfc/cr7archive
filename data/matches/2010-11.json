@@ -1914,14 +1914,16 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Angel Di Maria"
+        "assistedBy": "Angel Di Maria",
+        "goalkeeper": "Maarten Stekelenburg"
       },
       {
         "id": "ronaldo-goal-199",
         "goalNumber": 199,
         "minute": "81",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Maarten Stekelenburg"
       }
     ],
     "assistEvents": []
@@ -2783,7 +2785,8 @@
         "minute": "28",
         "goalType": "Penalty",
         "bodyPart": "Right foot",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Carlos Kameni"
       }
     ],
     "assistEvents": [
@@ -2848,7 +2851,8 @@
         "shotLocation": "Outside Box",
         "optaGoal": false,
         "creditedScorer": "Pepe",
-        "description": "Ronaldo's free kick deflected off Pepe and entered the net. The goal was recorded under Pepe's name, although Pepe and Real Madrid credited Ronaldo."
+        "description": "Ronaldo's free kick deflected off Pepe and entered the net. The goal was recorded under Pepe's name, although Pepe and Real Madrid credited Ronaldo.",
+        "goalkeeper": "Claudio Bravo"
       }
     ]
   },
