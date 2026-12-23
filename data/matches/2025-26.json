@@ -1738,7 +1738,8 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Wesley"
+        "assistedBy": "Wesley",
+        "goalkeeper": "Bruno Varela"
       }
     ],
     "assistEvents": []
