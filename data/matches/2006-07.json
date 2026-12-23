@@ -1204,7 +1204,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Gábor Király"
       },
       {
         "id": "ronaldo-goal-55",
@@ -1213,7 +1214,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Gary Neville"
+        "assistedBy": "Gary Neville",
+        "goalkeeper": "Gábor Király"
       }
     ],
     "assistEvents": []
