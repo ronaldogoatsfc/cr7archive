@@ -1052,7 +1052,8 @@
         "minute": "35",
         "goalType": "Open Play",
         "bodyPart": "Right foot",
-        "shotLocation": "Inside Box"
+        "shotLocation": "Inside Box",
+        "goalkeeper": "Wayne Hennessey"
       }
     ],
     "assistEvents": [
