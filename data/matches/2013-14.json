@@ -1518,7 +1518,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Dani Carvajal"
+        "assistedBy": "Dani Carvajal",
+        "goalkeeper": "Yoel Rodríguez"
       },
       {
         "id": "ronaldo-goal-400",
@@ -1527,7 +1528,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Gareth Bale"
+        "assistedBy": "Gareth Bale",
+        "goalkeeper": "Yoel Rodríguez"
       }
     ],
     "assistEvents": []
