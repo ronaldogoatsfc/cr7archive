@@ -1531,7 +1531,8 @@
         "minute": "5",
         "goalType": "Free Kick",
         "bodyPart": "Right foot",
-        "shotLocation": "Outside Box"
+        "shotLocation": "Outside Box",
+        "goalkeeper": "Steve Mandanda"
       },
       {
         "id": "ronaldo-goal-157",
@@ -1540,7 +1541,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Lassana Diarra"
+        "assistedBy": "Lassana Diarra",
+        "goalkeeper": "Steve Mandanda"
       }
     ],
     "assistEvents": [
@@ -1766,7 +1768,8 @@
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Pepe",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Steve Mandanda"
       },
       {
         "id": "ronaldo-goal-154",
@@ -1775,7 +1778,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Karim Benzema"
+        "assistedBy": "Karim Benzema",
+        "goalkeeper": "Steve Mandanda"
       }
     ],
     "assistEvents": [
@@ -1918,7 +1922,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Renan Brito Soares"
       },
       {
         "id": "ronaldo-goal-151",
@@ -1927,7 +1932,8 @@
         "goalType": "Open Play",
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
-        "assistedBy": "Esteban Granero"
+        "assistedBy": "Esteban Granero",
+        "goalkeeper": "Renan Brito Soares"
       }
     ],
     "assistEvents": []
@@ -2032,7 +2038,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Guti"
+        "assistedBy": "Guti",
+        "goalkeeper": "Carlos Kameni"
       }
     ],
     "assistEvents": []
@@ -2126,7 +2133,8 @@
         "goalNumber": 146,
         "minute": "35",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Daniel Aranzubia"
       }
     ],
     "assistEvents": []
