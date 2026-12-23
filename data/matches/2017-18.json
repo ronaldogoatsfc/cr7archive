@@ -2473,14 +2473,16 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Gareth Bale",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Boy Waterman"
       },
       {
         "id": "ronaldo-goal-610",
         "goalNumber": 610,
         "minute": "51",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Boy Waterman"
       }
     ],
     "assistEvents": []
