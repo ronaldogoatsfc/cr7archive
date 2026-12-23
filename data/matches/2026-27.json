@@ -568,7 +568,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Ayman Yahya",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Botirali Ergashev"
       }
     ]
   },
