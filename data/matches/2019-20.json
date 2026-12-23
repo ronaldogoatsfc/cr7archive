@@ -957,14 +957,16 @@
         "minute": "40",
         "goalType": "Penalty",
         "bodyPart": "Right foot",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Bartłomiej Drągowski"
       },
       {
         "id": "ronaldo-goal-722",
         "goalNumber": 722,
         "minute": "80",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Bartłomiej Drągowski"
       }
     ],
     "assistEvents": []
