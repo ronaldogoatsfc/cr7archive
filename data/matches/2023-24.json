@@ -3071,7 +3071,8 @@
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
         "assistedBy": "Sultan Al-Ghannam",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Bechir Ben Said"
       }
     ],
     "assistEvents": [
