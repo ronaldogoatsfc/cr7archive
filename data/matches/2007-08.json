@@ -722,7 +722,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Wayne Rooney",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Roy Carroll"
       }
     ],
     "assistEvents": []
@@ -2176,7 +2177,8 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "gameState": "Equalizer"
+        "gameState": "Equalizer",
+        "goalkeeper": "Roman Berezovskiy"
       }
     ],
     "assistEvents": [],
