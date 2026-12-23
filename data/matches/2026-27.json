@@ -79,7 +79,8 @@
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
         "assistedBy": "Nawaf Bu Washl",
-        "gameState": "Winning by 2"
+        "gameState": "Winning by 2",
+        "goalkeeper": "Orlando Mosquera"
       },
       {
         "id": "ronaldo-goal-990",
@@ -89,7 +90,8 @@
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Samu Costa",
-        "gameState": "Winning by 3"
+        "gameState": "Winning by 3",
+        "goalkeeper": "Orlando Mosquera"
       }
     ],
     "assistEvents": []
@@ -138,7 +140,8 @@
         "shotLocation": "Inside Box",
         "assistedBy": "Joao Félix",
         "gameState": "Equalizer",
-        "minute": "58"
+        "minute": "58",
+        "goalkeeper": "Mory Diaw"
       }
     ],
     "assistEvents": [
@@ -231,7 +234,8 @@
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
         "assistedBy": "Joao Félix",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Koen Casteels"
       }
     ]
   },
@@ -360,7 +364,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Samu Costa"
+        "assistedBy": "Samu Costa",
+        "goalkeeper": "Édouard Mendy"
       }
     ]
   },
@@ -478,7 +483,8 @@
         "assistedBy": "João Félix",
         "optaGoal": false,
         "creditedScorer": "Andrei Girotto",
-        "description": "Ronaldo's header was diverted by Andrei Girotto before crossing the line. Opta records it as an own goal, while the Saudi Pro League initially credited Ronaldo."
+        "description": "Ronaldo's header was diverted by Andrei Girotto before crossing the line. Opta records it as an own goal, while the Saudi Pro League initially credited Ronaldo.",
+        "goalkeeper": "Fernando Pacheco"
       }
     ]
   },
