@@ -251,7 +251,8 @@
         "minute": "32",
         "goalType": "Penalty",
         "bodyPart": "Right foot",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Chris Kirkland"
       }
     ],
     "assistEvents": []
@@ -285,7 +286,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Edwin van der Sar"
+        "assistedBy": "Edwin van der Sar",
+        "goalkeeper": "Robert Green"
       },
       {
         "id": "ronaldo-goal-115",
@@ -295,7 +297,8 @@
         "bodyPart": "Other",
         "shotLocation": "Inside Box",
         "assistedBy": "Owen Hargreaves",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Robert Green"
       }
     ],
     "assistEvents": [
@@ -495,7 +498,8 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Michael Carrick"
+        "assistedBy": "Michael Carrick",
+        "goalkeeper": "Mark Schwarzer"
       }
     ],
     "assistEvents": []
@@ -581,7 +585,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Scott Carson"
       }
     ],
     "assistEvents": [
@@ -849,7 +854,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Michael Carrick",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Shay Given"
       },
       {
         "id": "ronaldo-goal-104",
@@ -858,7 +864,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Darren Fletcher"
+        "assistedBy": "Darren Fletcher",
+        "goalkeeper": "Shay Given"
       }
     ],
     "assistEvents": [
@@ -1098,7 +1105,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Darren Fletcher"
+        "assistedBy": "Darren Fletcher",
+        "goalkeeper": "Marcus Hahnemann"
       }
     ],
     "assistEvents": []
@@ -1146,7 +1154,8 @@
         "goalType": "Free Kick",
         "bodyPart": "Right foot",
         "shotLocation": "Outside Box",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Shay Given"
       },
       {
         "id": "ronaldo-goal-96",
@@ -1155,7 +1164,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Carlos Tevez"
+        "assistedBy": "Carlos Tevez",
+        "goalkeeper": "Shay Given"
       },
       {
         "id": "ronaldo-goal-97",
@@ -1163,7 +1173,8 @@
         "minute": "88",
         "goalType": "Open Play",
         "bodyPart": "Left foot",
-        "shotLocation": "Inside Box"
+        "shotLocation": "Inside Box",
+        "goalkeeper": "Shay Given"
       }
     ],
     "assistEvents": []
@@ -1272,7 +1283,8 @@
         "goalType": "Open Play",
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
-        "assistedBy": "Ryan Giggs"
+        "assistedBy": "Ryan Giggs",
+        "goalkeeper": "Robert Green"
       }
     ],
     "assistEvents": []
@@ -1600,7 +1612,8 @@
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
         "assistedBy": "Ryan Giggs",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Brad Friedel"
       },
       {
         "id": "ronaldo-goal-85",
@@ -1609,7 +1622,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Carlos Tevez"
+        "assistedBy": "Carlos Tevez",
+        "goalkeeper": "Brad Friedel"
       }
     ],
     "assistEvents": []
@@ -1692,7 +1706,8 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Patrice Evra"
+        "assistedBy": "Patrice Evra",
+        "goalkeeper": "Jens Lehmann"
       }
     ],
     "assistEvents": []
@@ -1889,7 +1904,8 @@
         "minute": "59",
         "goalType": "Open Play",
         "bodyPart": "Header",
-        "shotLocation": "Inside Box"
+        "shotLocation": "Inside Box",
+        "goalkeeper": "Chris Kirkland"
       },
       {
         "id": "ronaldo-goal-78",
@@ -1898,7 +1914,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Wayne Rooney"
+        "assistedBy": "Wayne Rooney",
+        "goalkeeper": "Chris Kirkland"
       }
     ],
     "assistEvents": []
