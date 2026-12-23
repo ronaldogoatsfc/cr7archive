@@ -1062,7 +1062,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Hugo Almeida",
-        "gameState": "Equalizer"
+        "gameState": "Equalizer",
+        "goalkeeper": "Sergio Romero"
       }
     ],
     "assistEvents": [],
