@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-23",
+    "date": "2026-12-23",
+    "season": "2026/27",
+    "team": "Al Nassr",
+    "competition": "Saudi Super Cup",
+    "stage": "Final",
+    "opponent": "Al-Ahli",
+    "venue": "Neutral",
+    "result": "W",
+    "scoreFor": 3,
+    "scoreAgainst": 1,
+    "minutesPlayed": 77,
+    "goals": 1,
+    "assists": 0,
+    "yellowCard": null,
+    "redCard": null,
+    "stats": {
+      "shots": 4,
+      "shotsOnTarget": 2,
+      "aerialDuelsWon": 2,
+      "rating": 7.8,
+      "motm": false
+    },
+    "hasMatchComp": false,
+    "matchCompUrl": "",
+    "hasFullMatch": false,
+    "fullMatchUrl": "",
+    "goalEvents": [
+      {
+        "id": "ronaldo-goal-991",
+        "goalNumber": 991,
+        "minute": "72",
+        "goalType": "Penalty",
+        "bodyPart": "Right foot",
+        "shotLocation": "Penalty Spot",
+        "goalkeeper": "Édouard Mendy"
+      }
+    ]
+  },
+  {
     "id": "2026-12-20",
     "date": "2026-12-20",
     "season": "2026/27",
