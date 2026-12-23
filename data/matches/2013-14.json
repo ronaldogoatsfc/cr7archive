@@ -723,7 +723,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Gareth Bale"
+        "assistedBy": "Gareth Bale",
+        "goalkeeper": "Ralf Fährmann"
       },
       {
         "id": "ronaldo-goal-414",
@@ -731,7 +732,8 @@
         "minute": "74",
         "goalType": "Open Play",
         "bodyPart": "Right foot",
-        "shotLocation": "Inside Box"
+        "shotLocation": "Inside Box",
+        "goalkeeper": "Ralf Fährmann"
       }
     ],
     "assistEvents": [],
@@ -781,7 +783,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Gareth Bale",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Willy Caballero"
       }
     ],
     "assistEvents": []
@@ -991,7 +994,8 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Gareth Bale"
+        "assistedBy": "Gareth Bale",
+        "goalkeeper": "Ralf Fährmann"
       },
       {
         "id": "ronaldo-goal-407",
@@ -1000,7 +1004,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Karim Benzema"
+        "assistedBy": "Karim Benzema",
+        "goalkeeper": "Ralf Fährmann"
       }
     ],
     "assistEvents": [
@@ -2255,7 +2260,8 @@
         "goalNumber": 380,
         "minute": "90+1",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Willy Caballero"
       }
     ],
     "assistEvents": []
@@ -2679,7 +2685,8 @@
         "minute": "64",
         "goalType": "Open Play",
         "bodyPart": "Right foot",
-        "shotLocation": "Inside Box"
+        "shotLocation": "Inside Box",
+        "goalkeeper": "Sergio Asenjo"
       }
     ],
     "assistEvents": []
@@ -2714,7 +2721,8 @@
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
         "assistedBy": "Joao Moutinho",
-        "gameState": "Equalizer"
+        "gameState": "Equalizer",
+        "goalkeeper": "Roy Carroll"
       },
       {
         "id": "ronaldo-goal-367",
@@ -2724,7 +2732,8 @@
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
         "assistedBy": "Fabio Coentrão",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Roy Carroll"
       },
       {
         "id": "ronaldo-goal-368",
@@ -2732,7 +2741,8 @@
         "minute": "83",
         "goalType": "Free Kick",
         "bodyPart": "Right foot",
-        "shotLocation": "Outside Box"
+        "shotLocation": "Outside Box",
+        "goalkeeper": "Roy Carroll"
       }
     ],
     "assistEvents": [],
