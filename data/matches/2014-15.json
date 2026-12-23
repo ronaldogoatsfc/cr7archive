@@ -1101,7 +1101,8 @@
         "goalNumber": 466,
         "minute": "52",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Sergio Asenjo"
       }
     ],
     "assistEvents": []
@@ -2326,7 +2327,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "James Rodriguez",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Simon Mignolet"
       }
     ],
     "assistEvents": []
@@ -2373,7 +2375,8 @@
         "minute": "13",
         "goalType": "Penalty",
         "bodyPart": "Right foot",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Diego Mariño"
       },
       {
         "id": "ronaldo-goal-445",
@@ -2382,7 +2385,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Isco"
+        "assistedBy": "Isco",
+        "goalkeeper": "Diego Mariño"
       }
     ],
     "assistEvents": []
@@ -2645,7 +2649,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Karim Benzema"
+        "assistedBy": "Karim Benzema",
+        "goalkeeper": "Sergio Asenjo"
       }
     ],
     "assistEvents": []
