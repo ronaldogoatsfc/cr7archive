@@ -673,7 +673,8 @@
         "goalNumber": 415,
         "minute": "55",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Víctor Valdés"
       }
     ],
     "assistEvents": []
