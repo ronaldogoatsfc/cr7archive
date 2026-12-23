@@ -189,7 +189,8 @@
         "goalType": "Free Kick",
         "bodyPart": "Right foot",
         "shotLocation": "Outside Box",
-        "assistedBy": "Xabi Alonso"
+        "assistedBy": "Xabi Alonso",
+        "goalkeeper": "Willy Caballero"
       }
     ],
     "assistEvents": [
@@ -766,7 +767,8 @@
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
         "assistedBy": "Mesut Özil",
-        "gameState": "Equalizer"
+        "gameState": "Equalizer",
+        "goalkeeper": "Dudu Aouate"
       }
     ],
     "assistEvents": []
@@ -960,7 +962,8 @@
         "goalNumber": 345,
         "minute": "12",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "José Manuel Pinto"
       },
       {
         "id": "ronaldo-goal-346",
@@ -969,7 +972,8 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "José Manuel Pinto"
       }
     ],
     "assistEvents": []
@@ -1803,7 +1807,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Karim Benzema"
+        "assistedBy": "Karim Benzema",
+        "goalkeeper": "Kenneth Vermeer"
       }
     ],
     "assistEvents": [
@@ -2435,7 +2440,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Karim Benzema"
+        "assistedBy": "Karim Benzema",
+        "goalkeeper": "Kenneth Vermeer"
       },
       {
         "id": "ronaldo-goal-317",
@@ -2444,7 +2450,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Outside Box",
-        "assistedBy": "Karim Benzema"
+        "assistedBy": "Karim Benzema",
+        "goalkeeper": "Kenneth Vermeer"
       },
       {
         "id": "ronaldo-goal-318",
@@ -2453,7 +2460,8 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Sami Khedira"
+        "assistedBy": "Sami Khedira",
+        "goalkeeper": "Kenneth Vermeer"
       }
     ],
     "assistEvents": []
@@ -2777,7 +2785,8 @@
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
         "assistedBy": "José Callejón",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Toño"
       },
       {
         "id": "ronaldo-goal-309",
@@ -2785,7 +2794,8 @@
         "minute": "53",
         "goalType": "Open Play",
         "bodyPart": "Left foot",
-        "shotLocation": "Inside Box"
+        "shotLocation": "Inside Box",
+        "goalkeeper": "Toño"
       }
     ],
     "assistEvents": []
@@ -2820,7 +2830,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Sami Khedira"
+        "assistedBy": "Sami Khedira",
+        "goalkeeper": "Víctor Valdés"
       }
     ],
     "assistEvents": []
@@ -2892,7 +2903,8 @@
         "goalType": "Open Play",
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
-        "assistedBy": "Mesut Özil"
+        "assistedBy": "Mesut Özil",
+        "goalkeeper": "Víctor Valdés"
       }
     ],
     "assistEvents": []
