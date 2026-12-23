@@ -317,7 +317,8 @@
         "minute": "13",
         "goalType": "Penalty",
         "bodyPart": "Right foot",
-        "shotLocation": "Penalty Spot"
+        "shotLocation": "Penalty Spot",
+        "goalkeeper": "Meshaal Barsham"
       }
     ]
   },
