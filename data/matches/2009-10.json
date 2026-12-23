@@ -1253,7 +1253,8 @@
         "goalType": "Open Play",
         "bodyPart": "Header",
         "shotLocation": "Inside Box",
-        "assistedBy": "Kaka"
+        "assistedBy": "Kaka",
+        "goalkeeper": "Renan Brito Soares"
       },
       {
         "id": "ronaldo-goal-162",
@@ -1262,7 +1263,8 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Kaka"
+        "assistedBy": "Kaka",
+        "goalkeeper": "Renan Brito Soares"
       }
     ],
     "assistEvents": []
