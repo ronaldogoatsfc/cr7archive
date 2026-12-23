@@ -586,7 +586,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Outside Box",
-        "assistedBy": "Sami Khedira"
+        "assistedBy": "Sami Khedira",
+        "goalkeeper": "Heurelho Gomes"
       }
     ],
     "assistEvents": [],
@@ -685,7 +686,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Kaka"
+        "assistedBy": "Kaka",
+        "goalkeeper": "Heurelho Gomes"
       }
     ],
     "assistEvents": [],
@@ -818,14 +820,16 @@
         "goalType": "Open Play",
         "bodyPart": "Left foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Mesut Ozil"
+        "assistedBy": "Mesut Ozil",
+        "goalkeeper": "Willy Caballero"
       },
       {
         "id": "ronaldo-goal-218",
         "goalNumber": 218,
         "minute": "67",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Willy Caballero"
       },
       {
         "id": "ronaldo-goal-219",
@@ -834,7 +838,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Sergio Canales"
+        "assistedBy": "Sergio Canales",
+        "goalkeeper": "Willy Caballero"
       }
     ],
     "assistEvents": []
