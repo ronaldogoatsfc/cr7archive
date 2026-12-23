@@ -654,7 +654,8 @@
         "goalNumber": 927,
         "minute": "27",
         "goalType": "Penalty",
-        "bodyPart": "Right foot"
+        "bodyPart": "Right foot",
+        "goalkeeper": "Seyed Hossein Hosseini"
       }
     ],
     "assistEvents": []
