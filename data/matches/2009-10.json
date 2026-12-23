@@ -387,7 +387,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Sergio Ramos",
-        "gameState": "Equalizer"
+        "gameState": "Equalizer",
+        "goalkeeper": "Dudu Aouate"
       },
       {
         "id": "ronaldo-goal-176",
@@ -397,7 +398,8 @@
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
         "assistedBy": "Sergio Ramos",
-        "gameState": "Match winner"
+        "gameState": "Match winner",
+        "goalkeeper": "Dudu Aouate"
       },
       {
         "id": "ronaldo-goal-177",
@@ -406,7 +408,8 @@
         "goalType": "Open Play",
         "bodyPart": "Right foot",
         "shotLocation": "Inside Box",
-        "assistedBy": "Alvaro Arbeloa"
+        "assistedBy": "Alvaro Arbeloa",
+        "goalkeeper": "Dudu Aouate"
       }
     ],
     "assistEvents": []
