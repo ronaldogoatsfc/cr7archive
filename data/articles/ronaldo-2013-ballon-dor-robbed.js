@@ -382,40 +382,8 @@ const ronaldo2013BallonDorRobbed = {
           "url": "https://en.as.com/en/2018/01/08/football/1515427007_113080.html"
         },
         {
-          "label": "FIFA extends Ballon d'Or voting deadline — The Guardian",
-          "url": "https://www.theguardian.com/football/2013/nov/20/cristiano-ronaldo-fifa-ballon-dor"
-        },
-        {
-          "label": "FIFA's explanation of the extended voting period — Sporting News",
-          "url": "https://www.sportingnews.com/au/other-sports/news/fifa-extends-ballon-dor-voting-deadline/wdojsa95eblo1wre6mm7a3147"
-        },
-        {
           "label": "FIFA Ballon d'Or 2013: official points and voting totals — FIFA archive",
           "url": "https://web.archive.org/web/20140910123529/http://www.fifa.com/ballondor/news/newsid=2260390/index.html"
-        },
-        {
-          "label": "Ronaldo wins 2013 Ballon d'Or — UEFA",
-          "url": "https://www.uefa.com/uefachampionsleague/news/0211-0e8869abdac8-dbab30485043-1000--ronaldo-ends-messi-reign-with-ballon-d-or-win/"
-        },
-        {
-          "label": "2013 Ballon d'Or voting breakdown — RTVE",
-          "url": "https://www.rtve.es/deportes/20140114/cristiano-ronaldo-gana-con-2799-votos/848100/"
-        },
-        {
-          "label": "2013 calendar-year comparison — Messi vs Ronaldo",
-          "url": "https://messivsronaldo17.com/seasons/2013"
-        },
-        {
-          "label": "Franck Ribéry's 2012/13 Champions League statistics — StatBunker",
-          "url": "https://betl.statbunker.com/players/GetHistoryStats?comps_type=UCL&dates=-1&player_id=18728"
-        },
-        {
-          "label": "2013 calendar-year goal comparison — NBC Sports",
-          "url": "https://www.nbcsports.com/soccer/news/cristiano-ronaldo-wins-2013-ballon-dor-crowned-worlds-best-player"
-        },
-        {
-          "label": "Messi's 91-goal calendar year in 2012 — FC Barcelona",
-          "url": "https://www.fcbarcelona.com/en/news/1146881/messi-ends-2012-with-91-goals/amp"
         }
       ]
     }
