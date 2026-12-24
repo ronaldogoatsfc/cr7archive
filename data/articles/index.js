@@ -22,6 +22,7 @@ import ronaldo201516ChampionsLeague from "./ronaldo-2015-16-champions-league";
 import ronaldo201617ChampionsLeague from "./ronaldo-2016-17-champions-league";
 import ronaldo201718ChampionsLeague from "./ronaldo-2017-18-champions-league";
 import ronaldo2017BallonDor from "./ronaldo-2017-ballon-dor";
+import ronaldo2013BallonDorRobbed from "./ronaldo-2013-ballon-dor-robbed";
 
 const articles = [
   ronaldoScoringRate,
@@ -47,7 +48,8 @@ const articles = [
   ronaldo201516ChampionsLeague,
   ronaldo201617ChampionsLeague,
   ronaldo201718ChampionsLeague,
-  ronaldo2017BallonDor
+  ronaldo2017BallonDor,
+  ronaldo2013BallonDorRobbed
 ];
 
 export default articles;
