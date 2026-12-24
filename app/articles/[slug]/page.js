@@ -99,7 +99,11 @@ function ArticleMatchLog({ date, team = "Real Madrid", competition = "La Liga" }
                           ? portugal202425Matches
                         : team === "Portugal" && competition === "UEFA European Championship"
                           ? portugalEuroMatches
-                          : seasonMatches;
+                          : date >= "2013-01-01" && date <= "2013-06-30"
+                            ? ronaldo2012_13Matches
+                            : date >= "2013-08-01" && date <= "2013-11-29"
+                              ? madridLaDecimaMatches
+                              : seasonMatches;
   const match = matchSource.find(
     (item) => item.date === date && item.team === team && item.competition === competition
   );
