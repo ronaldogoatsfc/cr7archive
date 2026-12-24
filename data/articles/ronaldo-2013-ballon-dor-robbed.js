@@ -173,6 +173,68 @@ const ronaldo2013BallonDorRobbed = {
     },
     {
       "type": "heading",
+      "text": "The autumn surge"
+    },
+    {
+      "type": "paragraph",
+      "text": "The second half of the voting period brought another extraordinary run. Ronaldo scored a hat-trick and supplied an assist in the 6–1 win away to Galatasaray, scored twice against Getafe and Elche, and rescued a late 3–2 win away to Levante. He then scored twice against Juventus, hit a hat-trick in the 7–3 win over Sevilla, scored twice at Rayo Vallecano, and finished the run with a hat-trick and an assist against Real Sociedad."
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-09-17",
+      "team": "Real Madrid",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-09-22",
+      "team": "Real Madrid",
+      "competition": "La Liga"
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-09-25",
+      "team": "Real Madrid",
+      "competition": "La Liga"
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-10-05",
+      "team": "Real Madrid",
+      "competition": "La Liga"
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-10-23",
+      "team": "Real Madrid",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-10-30",
+      "team": "Real Madrid",
+      "competition": "La Liga"
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-11-02",
+      "team": "Real Madrid",
+      "competition": "La Liga"
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-11-05",
+      "team": "Real Madrid",
+      "competition": "UEFA Champions League"
+    },
+    {
+      "type": "matchLog",
+      "date": "2013-11-09",
+      "team": "Real Madrid",
+      "competition": "La Liga"
+    },
+    {
+      "type": "heading",
       "text": "Portugal: the performances that defined the race"
     },
     {
@@ -233,7 +295,7 @@ const ronaldo2013BallonDorRobbed = {
     },
     {
       "type": "paragraph",
-      "text": "The difference is the kind of case each player was making. Ribéry's strongest argument was his role in one of the most successful club teams of the era. Ronaldo's was the scale and consistency of his individual output. During the voting period, Ronaldo scored 67 times; Ribéry's 2013 output was far lower, and his Champions League contribution across the campaign was one goal and three assists. Bayern's collective success was extraordinary, but it did not automatically make Ribéry the strongest individual performer."
+      "text": "The difference is the kind of case each player was making. Ribéry's strongest argument was his role in one of the most successful club teams of the era. Ronaldo's was the scale and consistency of his individual output. Contemporary reporting listed Ribéry with 21 goals in 50 appearances across club and country in 2013. Ronaldo finished the calendar year with 69 goals in 59 games, having already scored 67 before the November 29 voting cutoff. Ribéry's Champions League contribution across the 2012/13 campaign was one goal and three assists. Bayern's collective success was extraordinary, but it did not automatically make Ribéry the strongest individual performer."
     },
     {
       "type": "paragraph",
@@ -342,6 +404,18 @@ const ronaldo2013BallonDorRobbed = {
         {
           "label": "2013 calendar-year comparison — Messi vs Ronaldo",
           "url": "https://messivsronaldo17.com/seasons/2013"
+        },
+        {
+          "label": "Franck Ribéry's 2012/13 Champions League statistics — StatBunker",
+          "url": "https://betl.statbunker.com/players/GetHistoryStats?comps_type=UCL&dates=-1&player_id=18728"
+        },
+        {
+          "label": "2013 calendar-year goal comparison — NBC Sports",
+          "url": "https://www.nbcsports.com/soccer/news/cristiano-ronaldo-wins-2013-ballon-dor-crowned-worlds-best-player"
+        },
+        {
+          "label": "Messi's 91-goal calendar year in 2012 — FC Barcelona",
+          "url": "https://www.fcbarcelona.com/en/news/1146881/messi-ends-2012-with-91-goals/amp"
         }
       ]
     }
