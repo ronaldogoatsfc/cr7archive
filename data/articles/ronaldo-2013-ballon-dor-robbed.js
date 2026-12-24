@@ -391,7 +391,7 @@ const ronaldo2013BallonDorRobbed = {
         },
         {
           "label": "FIFA Ballon d'Or 2013: official points and voting totals — FIFA archive",
-          "url": "https://dev.arabicstore1.workers.dev/googleai/decoding-https-web.archive.org/web/20140910123529/http:/www.fifa.com/ballondor/news/newsid%3D2260390/index.html"
+          "url": "https://web.archive.org/web/20140910123529/http://www.fifa.com/ballondor/news/newsid=2260390/index.html"
         },
         {
           "label": "Ronaldo wins 2013 Ballon d'Or — UEFA",
