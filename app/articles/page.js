@@ -58,8 +58,13 @@ export default function ArticlesPage() {
     [sortedArticles]
   );
 
+  const mythArticles = useMemo(
+    () => sortedArticles.filter((article) => article.category === "Myths & Misconceptions"),
+    [sortedArticles]
+  );
+
   const campaignArticles = useMemo(
-    () => sortedArticles.filter((article) => !statisticalAnalysisSlugs.has(article.slug)),
+    () => sortedArticles.filter((article) => !statisticalAnalysisSlugs.has(article.slug) && article.category !== "Myths & Misconceptions"),
     [sortedArticles]
   );
 
@@ -111,6 +116,7 @@ export default function ArticlesPage() {
       </section>
 
       <ArticleRail title="Statistical Analyses" articles={statisticalArticles} />
+      <ArticleRail title="Myths & Misconceptions" articles={mythArticles} />
       <ArticleRail title="Campaign Performances" articles={campaignArticles} />
 
       <section className="mt-14 border-t border-line pt-10">
