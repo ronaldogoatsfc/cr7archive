@@ -5,6 +5,7 @@ import allMatches from "@/data/all-matches";
 import madrid2016_17Matches from "@/data/matches/2016-17.json";
 import madrid2017_18Matches from "@/data/matches/2017-18.json";
 import seasonMatches from "@/data/matches/2011-12.json";
+import ronaldo2012_13Matches from "@/data/matches/2012-13.json";
 import madridLaDecimaMatches from "@/data/matches/2013-14.json";
 import madrid2015_16Matches from "@/data/matches/2015-16.json";
 import unitedCupMatches from "@/data/matches/2003-04.json";
@@ -77,7 +78,7 @@ function ArticleMatchLog({ date, team = "Real Madrid", competition = "La Liga" }
         : is2017MadridMatch
           ? date <= "2017-06-30" ? madrid2016_17Matches : madrid2017_18Matches
           : isRealMadridUclMatch
-            ? madridLaDecimaMatches
+            ? (date < "2013-07-01" ? ronaldo2012_13Matches : madridLaDecimaMatches)
             : team === "Manchester United" && competition === "FA Cup"
               ? unitedCupMatches
               : team === "Manchester United" && competition === "UEFA Champions League"
@@ -705,6 +706,9 @@ export default async function ArticlePage({ params }) {
       <h1 className="mt-4 font-display text-4xl font-semibold text-paper">
         {article.title}
       </h1>
+      {article.subtitle && (
+        <p className="mt-3 text-lg leading-relaxed text-paper-dim">{article.subtitle}</p>
+      )}
 
       <div className="mt-3 font-mono text-xs text-paper-dim">
         {article.author} · {article.datePublished} ·{" "}
