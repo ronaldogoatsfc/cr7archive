@@ -163,7 +163,7 @@ function PhysicalMatchAwards({ awards }) {
         {seasons.map(([season, items]) => (
           <section key={season}>
             <div className="mb-4 flex items-baseline justify-between gap-3 border-b border-line pb-2">
-              <h3 className="font-display text-xl font-semibold text-gold">
+              <h3 className="font-display text-xl font-semibold text-paper">
                 {season}
               </h3>
               <span className="font-mono text-[10px] uppercase tracking-wider text-paper-dim">
@@ -174,36 +174,37 @@ function PhysicalMatchAwards({ awards }) {
               {items.map((award) => {
                 const parts = (award.notes || "").split(" · ");
                 const matchweek = parts[0]?.startsWith("Matchweek");
-                const date = matchweek
-                  ? parts[1]
-                  : /^\d{4}-\d{2}-\d{2}$/.test(parts[0] || "")
-                    ? parts[0]
-                    : "";
+                const date = matchweek ? parts[1] : parts[0];
                 const fixture = matchweek
-                  ? parts.slice(2).join(" · ")
-                  : parts.slice(date ? 1 : 0).join(" · ");
-                const displayDate = date
+                  ? parts[2] || ""
+                  : parts.slice(1, 2).join(" · ");
+                const competition = matchweek
+                  ? (award.club === "Manchester United" ? "Premier League" : "Saudi Pro League")
+                  : parts.slice(2).join(" · ");
+                const displayDate = /^\\d{4}-\\d{2}-\\d{2}$/.test(date || "")
                   ? new Date(date + "T12:00:00").toLocaleDateString("en-US", {
                       month: "short",
                       day: "numeric",
                       year: "numeric",
                     })
                   : "";
+                const competitionLabel = matchweek && parts[0]
+                  ? `${competition} ${parts[0]}`
+                  : competition;
                 return (
                   <article
                     key={award.id}
-                    className="rounded-xl border border-line bg-pitch-raised p-4 transition hover:border-gold/60"
+                    className="rounded-xl border border-line bg-pitch-raised p-4 transition hover:border-line"
                   >
-                    <p className="font-medium leading-snug text-paper">
-                      {matchweek ? parts[0] : fixture || award.name}
+                    <p className="font-semibold leading-snug text-paper">
+                      {fixture || award.name}
                     </p>
-                    {matchweek && (
-                      <p className="mt-2 text-sm font-semibold text-gold">{fixture}</p>
-                    )}
                     {displayDate && (
                       <p className="mt-2 text-xs text-paper-dim">{displayDate}</p>
                     )}
-                    <p className="mt-2 text-xs text-paper-dim">{award.club}</p>
+                    {competitionLabel && (
+                      <p className="mt-2 text-xs text-paper-dim">{competitionLabel}</p>
+                    )}
                   </article>
                 );
               })}
