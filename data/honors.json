@@ -2261,5 +2261,104 @@
     "year": 2021,
     "domestic": false,
     "notes": "2021-11-23 · Villarreal 0-2 Manchester United · Official UEFA Player of the Match"
+  },
+  {
+    "id": "motm-2023-arab-cup-raja-ca",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Al-Nassr",
+    "season": "2023/24",
+    "year": 2023,
+    "domestic": false,
+    "notes": "2023-08-06 · Raja CA 1-3 Al-Nassr · Arab Club Champions Cup quarter-final",
+    "hidden": true
+  },
+  {
+    "id": "motm-2023-arab-cup-al-shorta",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Al-Nassr",
+    "season": "2023/24",
+    "year": 2023,
+    "domestic": false,
+    "notes": "2023-08-09 · Al-Nassr 1-0 Al-Shorta · Arab Club Champions Cup semi-final",
+    "hidden": true
+  },
+  {
+    "id": "motm-2023-afc-al-duhail",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Al-Nassr",
+    "season": "2023/24",
+    "year": 2023,
+    "domestic": false,
+    "notes": "2023-10-24 · Al-Nassr 4-3 Al-Duhail · AFC Champions League group stage",
+    "hidden": true
+  },
+  {
+    "id": "motm-2024-afc-al-rayyan",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Al-Nassr",
+    "season": "2024/25",
+    "year": 2024,
+    "domestic": false,
+    "notes": "2024-09-30 · Al-Nassr 2-1 Al-Rayyan · AFC Champions League Elite",
+    "hidden": true
+  },
+  {
+    "id": "motm-2020-supercoppa-napoli",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Juventus",
+    "season": "2020/21",
+    "year": 2021,
+    "domestic": false,
+    "notes": "2021-01-20 · Juventus 2-0 Napoli · Supercoppa Italiana final",
+    "hidden": true
+  },
+  {
+    "id": "motm-2014-uefa-super-cup-sevilla",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Real Madrid",
+    "season": "2014/15",
+    "year": 2014,
+    "domestic": false,
+    "notes": "2014-08-12 · Real Madrid 2-0 Sevilla · UEFA Super Cup",
+    "hidden": true
+  },
+  {
+    "id": "motm-2016-cwc-kashima",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Real Madrid",
+    "season": "2016/17",
+    "year": 2016,
+    "domestic": false,
+    "notes": "2016-12-18 · Real Madrid 4-2 Kashima Antlers · FIFA Club World Cup final",
+    "hidden": true
+  },
+  {
+    "id": "motm-2017-ucl-final-juventus",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Real Madrid",
+    "season": "2016/17",
+    "year": 2017,
+    "domestic": false,
+    "notes": "2017-06-03 · Juventus 1-4 Real Madrid · UEFA Champions League final",
+    "hidden": true
+  },
+  {
+    "id": "motm-2017-cwc-gremio",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Real Madrid",
+    "season": "2017/18",
+    "year": 2017,
+    "domestic": false,
+    "notes": "2017-12-16 · Real Madrid 1-0 Grêmio · FIFA Club World Cup final",
+    "hidden": true
   }
 ]
