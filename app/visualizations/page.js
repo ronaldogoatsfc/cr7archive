@@ -34,6 +34,7 @@ import {
   goalsPer90BySeason,
   winPercentageByCompetition,
   appearancesByClub,
+  appearancesByCompetition,
   goalsAndAssistsByClub,
 } from "@/lib/stats";
 
@@ -321,6 +322,7 @@ export default function VisualizationsPage() {
     .sort((a, b) => b.winPercentage - a.winPercentage)
     .slice(0, 7);
   const appearancesClub = appearancesByClub(matches);
+  const appearancesCompetition = appearancesByCompetition(matches);
   const clubContributions = goalsAndAssistsByClub(matches);
 
   const goalsPerAppearance = byClub
@@ -596,6 +598,23 @@ export default function VisualizationsPage() {
         calculation: "Each record with a team name contributes one appearance to that club.",
         interpretation: "Use this to compare the volume of logged matches across clubs.",
         limitation: "This method counts records as appearances; it relies on the match log containing the intended appearances and excluding duplicates.",
+      },
+    },
+    {
+      title: "Appearances by competition",
+      category: "Appearances",
+      breakdown: "Competition",
+      description: "Logged appearances grouped by competition, ranked from most to fewest.",
+      data: appearancesCompetition,
+      xKey: "name",
+      horizontal: true,
+      height: "h-[34rem]",
+      keys: [{ key: "appearances", name: "Appearances", color: GOLD }],
+      explanation: {
+        shows: "The number of logged match appearances in each competition.",
+        calculation: "Each match record contributes one appearance to its competition, then competitions are sorted by total appearances.",
+        interpretation: "The longest bars identify the competitions in which Ronaldo has the most recorded appearances.",
+        limitation: "The chart reflects the current match archive. Missing matches, inconsistent competition labels, or any friendly matches included in the dataset can affect the totals.",
       },
     },
     {
