@@ -466,7 +466,7 @@ export default function Home() {
                 Trophy cabinet
               </p>
               <h2 className="mt-2 font-display text-2xl font-semibold text-paper">
-                35 official trophies
+                {trophyCount} official trophies
               </h2>
               <p className="mt-2 max-w-2xl text-paper-dim">
                 A snapshot of some of the most significant team trophies won
