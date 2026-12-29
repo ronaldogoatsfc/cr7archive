@@ -2231,5 +2231,55 @@
     "year": 2025,
     "domestic": true,
     "notes": "Inaugural Fans' Choice Awards winner; earned after 15 Man of the Match awards."
+  },
+  {
+    "id": "2019-20-r16-2l-juventus-lyon",
+    "name": "UEFA Champions League Player of the Match",
+    "category": "Continental Individual Award",
+    "club": "Juventus",
+    "season": "2019/20",
+    "year": 2020,
+    "domestic": false,
+    "notes": "2020-08-07 · Lyon 2-1 · Matchday award"
+  },
+  {
+    "id": "2021-22-md2-man-utd-villarreal",
+    "name": "UEFA Champions League Player of the Match",
+    "category": "Continental Individual Award",
+    "club": "Manchester United",
+    "season": "2021/22",
+    "year": 2021,
+    "domestic": false,
+    "notes": "2021-09-29 · Villarreal 2-1 · Matchday award"
+  },
+  {
+    "id": "2021-22-md3-man-utd-atalanta",
+    "name": "UEFA Champions League Player of the Match",
+    "category": "Continental Individual Award",
+    "club": "Manchester United",
+    "season": "2021/22",
+    "year": 2021,
+    "domestic": false,
+    "notes": "2021-10-20 · Atalanta 3-2 · Matchday award"
+  },
+  {
+    "id": "2021-22-md4-atalanta-man-utd",
+    "name": "UEFA Champions League Player of the Match",
+    "category": "Continental Individual Award",
+    "club": "Manchester United",
+    "season": "2021/22",
+    "year": 2021,
+    "domestic": false,
+    "notes": "2021-11-02 · Atalanta 2-2 · Matchday award"
+  },
+  {
+    "id": "2021-22-md5-villarreal-man-utd",
+    "name": "UEFA Champions League Player of the Match",
+    "category": "Continental Individual Award",
+    "club": "Manchester United",
+    "season": "2021/22",
+    "year": 2021,
+    "domestic": false,
+    "notes": "2021-11-23 · Villarreal 2-0 · Matchday award"
   }
 ]
