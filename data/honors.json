@@ -2360,5 +2360,16 @@
     "domestic": false,
     "notes": "2017-12-16 · Real Madrid 1-0 Grêmio · FIFA Club World Cup final",
     "hidden": true
+  },
+  {
+    "id": "motm-2018-supercoppa-juventus-milan",
+    "name": "Man of the Match",
+    "category": "Match-level Man of the Match",
+    "club": "Juventus",
+    "season": "2018/19",
+    "year": 2019,
+    "domestic": false,
+    "notes": "2019-01-16 · Juventus 1-0 AC Milan · Supercoppa Italiana final",
+    "hidden": true
   }
 ]
