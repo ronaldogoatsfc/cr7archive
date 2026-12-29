@@ -176,7 +176,7 @@ function PhysicalMatchAwards({ awards }) {
                 const matchweek = parts[0]?.startsWith("Matchweek");
                 const date = matchweek
                   ? parts[1]
-                  : /^\\d{4}-\\d{2}-\\d{2}$/.test(parts[0] || "")
+                  : /^\d{4}-\d{2}-\d{2}$/.test(parts[0] || "")
                     ? parts[0]
                     : "";
                 const fixture = matchweek
