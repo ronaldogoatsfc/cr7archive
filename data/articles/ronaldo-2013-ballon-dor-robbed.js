@@ -1,11 +1,11 @@
 const ronaldo2013BallonDorRobbed = {
   "slug": "ronaldo-2013-ballon-dor-robbed",
-  "title": "Was Cristiano Ronaldo Really Robbed of the 2013 Ballon d'Or?",
+  "title": "Why Cristiano Ronaldo Deserved the 2013 Ballon d'Or",
   "subtitle": "Franck Ribéry called it a theft. But when the performances, numbers, and context are examined, was Ronaldo really the wrong winner?",
   "category": "Myths & Misconceptions",
   "author": "Soham",
   "datePublished": "2026-12-24",
-  "description": "Franck Ribéry called the 2013 Ballon d'Or result a theft. A closer look at Cristiano Ronaldo's 67 goals during the voting period, his decisive performances, and the cases for Messi and Ribéry.",
+  "description": "A closer look at Cristiano Ronaldo's 67 goals during the voting period, his decisive performances, and why he deserved to win the 2013 Ballon d'Or ahead of Lionel Messi and Franck Ribéry.",
   "tags": [
     "Myths & Misconceptions",
     "Ballon d'Or",
@@ -360,7 +360,7 @@ const ronaldo2013BallonDorRobbed = {
     },
     {
       "type": "heading",
-      "text": "Verdict: was Ronaldo really robbed?"
+      "text": "Verdict: why Ronaldo was a deserving winner"
     },
     {
       "type": "paragraph",
