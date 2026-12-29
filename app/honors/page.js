@@ -228,14 +228,16 @@ export default function HonorsPage() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [selectedHonor]);
 
-  const years = useMemo(() => getYearsSorted(honors), []);
-  const seasons = useMemo(() => getSeasonsSorted(honors), []);
-  const clubs = useMemo(() => getUniqueValues(honors, "club"), []);
-  const awards = useMemo(() => getUniqueValues(honors, "name"), []);
+  const visibleHonors = useMemo(() => honors.filter((honor) => !honor.hidden), []);
+
+  const years = useMemo(() => getYearsSorted(visibleHonors), [visibleHonors]);
+  const seasons = useMemo(() => getSeasonsSorted(visibleHonors), [visibleHonors]);
+  const clubs = useMemo(() => getUniqueValues(visibleHonors, "club"), [visibleHonors]);
+  const awards = useMemo(() => getUniqueValues(visibleHonors, "name"), [visibleHonors]);
 
   const filtered = useMemo(
     () =>
-      filterHonors(honors, filters).sort((a, b) => {
+      filterHonors(visibleHonors, filters).sort((a, b) => {
         const aKey = a.date || `${a.year}-01-01`;
         const bKey = b.date || `${b.year}-01-01`;
         return bKey.localeCompare(aKey);
