@@ -1771,5 +1771,15 @@
     "year": 2013,
     "domestic": false,
     "notes": "Friendly competition"
+  },
+  {
+    "id": "2026-gsa-the-greatest",
+    "name": "The Greatest",
+    "category": "Global Individual Award",
+    "club": "Al-Nassr",
+    "season": "2026/27",
+    "year": 2026,
+    "domestic": false,
+    "notes": "Inaugural recipient of the special Globe Soccer Awards honour."
   }
 ]
