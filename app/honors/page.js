@@ -137,10 +137,11 @@ function HonorGroup({ category, items, onSelect }) {
 }
 
 function PhysicalMatchAwards({ awards }) {
-  const sortedAwards = [...awards].sort((a, b) => {
-    if (b.year !== a.year) return b.year - a.year;
-    return (b.notes || "").localeCompare(a.notes || "");
-  });
+  const seasons = [...awards.reduce((groups, award) => {
+    if (!groups.has(award.season)) groups.set(award.season, []);
+    groups.get(award.season).push(award);
+    return groups;
+  }, new Map()).entries()].sort(([a], [b]) => b.localeCompare(a));
 
   return (
     <section className="mt-16 border-t border-line pt-10">
@@ -149,25 +150,65 @@ function PhysicalMatchAwards({ awards }) {
           Match-level physical awards
         </h2>
         <span className="font-mono text-xs uppercase tracking-wider text-paper-dim">
-          {sortedAwards.length} awards
+          {awards.length} awards
         </span>
       </div>
-      <p className="mb-6 max-w-3xl text-sm leading-relaxed text-paper-dim">
-        These entries record physical match awards presented to Cristiano Ronaldo.
-        The award names are used interchangeably across competitions and sources:
-        King of the Match, Man of the Match, and Player of the Match. This section
-        is separate from the individual honors filters above.
+      <p className="mb-8 max-w-3xl text-sm leading-relaxed text-paper-dim">
+        These are physical match awards presented to Cristiano Ronaldo. Award
+        names are used interchangeably across competitions and sources:
+        King of the Match, Man of the Match, and Player of the Match. Matchweek
+        labels and scorelines identify the corresponding fixtures.
       </p>
-      <div className="divide-y divide-line border-y border-line">
-        {sortedAwards.map((award) => (
-          <article key={award.id} className="flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
-            <p className="text-sm font-medium text-paper">
-              {award.notes || award.name}
-            </p>
-            <p className="shrink-0 text-xs text-paper-dim">
-              {award.club} · {award.season}
-            </p>
-          </article>
+      <div className="space-y-10">
+        {seasons.map(([season, items]) => (
+          <section key={season}>
+            <div className="mb-4 flex items-baseline justify-between gap-3 border-b border-line pb-2">
+              <h3 className="font-display text-xl font-semibold text-gold">
+                {season}
+              </h3>
+              <span className="font-mono text-[10px] uppercase tracking-wider text-paper-dim">
+                {items.length} {items.length === 1 ? "award" : "awards"}
+              </span>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {items.map((award) => {
+                const parts = (award.notes || "").split(" · ");
+                const matchweek = parts[0]?.startsWith("Matchweek");
+                const date = matchweek
+                  ? parts[1]
+                  : /^\\d{4}-\\d{2}-\\d{2}$/.test(parts[0] || "")
+                    ? parts[0]
+                    : "";
+                const fixture = matchweek
+                  ? parts.slice(2).join(" · ")
+                  : parts.slice(date ? 1 : 0).join(" · ");
+                const displayDate = date
+                  ? new Date(date + "T12:00:00").toLocaleDateString("en-US", {
+                      month: "short",
+                      day: "numeric",
+                      year: "numeric",
+                    })
+                  : "";
+                return (
+                  <article
+                    key={award.id}
+                    className="rounded-xl border border-line bg-pitch-raised p-4 transition hover:border-gold/60"
+                  >
+                    <p className="font-medium leading-snug text-paper">
+                      {matchweek ? parts[0] : fixture || award.name}
+                    </p>
+                    {matchweek && (
+                      <p className="mt-2 text-sm font-semibold text-gold">{fixture}</p>
+                    )}
+                    {displayDate && (
+                      <p className="mt-2 text-xs text-paper-dim">{displayDate}</p>
+                    )}
+                    <p className="mt-2 text-xs text-paper-dim">{award.club}</p>
+                  </article>
+                );
+              })}
+            </div>
+          </section>
         ))}
       </div>
     </section>
