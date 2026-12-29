@@ -136,6 +136,44 @@ function HonorGroup({ category, items, onSelect }) {
   );
 }
 
+function PhysicalMatchAwards({ awards }) {
+  const sortedAwards = [...awards].sort((a, b) => {
+    if (b.year !== a.year) return b.year - a.year;
+    return (b.notes || "").localeCompare(a.notes || "");
+  });
+
+  return (
+    <section className="mt-16 border-t border-line pt-10">
+      <div className="mb-3 flex flex-wrap items-baseline justify-between gap-3">
+        <h2 className="font-display text-2xl font-semibold text-paper">
+          Match-level physical awards
+        </h2>
+        <span className="font-mono text-xs uppercase tracking-wider text-paper-dim">
+          {sortedAwards.length} awards
+        </span>
+      </div>
+      <p className="mb-6 max-w-3xl text-sm leading-relaxed text-paper-dim">
+        These entries record physical match awards presented to Cristiano Ronaldo.
+        The award names are used interchangeably across competitions and sources:
+        King of the Match, Man of the Match, and Player of the Match. This section
+        is separate from the individual honors filters above.
+      </p>
+      <div className="divide-y divide-line border-y border-line">
+        {sortedAwards.map((award) => (
+          <article key={award.id} className="flex flex-col gap-1 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+            <p className="text-sm font-medium text-paper">
+              {award.notes || award.name}
+            </p>
+            <p className="shrink-0 text-xs text-paper-dim">
+              {award.club} · {award.season}
+            </p>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 function HonorDetailsModal({ honor, onClose }) {
   if (!honor) return null;
 
@@ -229,6 +267,10 @@ export default function HonorsPage() {
   }, [selectedHonor]);
 
   const visibleHonors = useMemo(() => honors.filter((honor) => !honor.hidden), []);
+  const physicalMatchAwards = useMemo(
+    () => honors.filter((honor) => honor.category === "Match-level Man of the Match"),
+    []
+  );
 
   const years = useMemo(() => getYearsSorted(visibleHonors), [visibleHonors]);
   const seasons = useMemo(() => getSeasonsSorted(visibleHonors), [visibleHonors]);
@@ -297,6 +339,7 @@ export default function HonorsPage() {
           No honors fit these filters. Try resetting them.
         </div>
       )}
+      <PhysicalMatchAwards awards={physicalMatchAwards} />
       <HonorDetailsModal honor={selectedHonor} onClose={() => setSelectedHonor(null)} />
     </div>
   );
