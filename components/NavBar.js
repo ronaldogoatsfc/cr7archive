@@ -233,9 +233,6 @@ export default function NavBar() {
                   <a href="https://x.com/ronaldogoatsfc" target="_blank" rel="noopener noreferrer" aria-label="X" title="X" className="text-paper-dim transition hover:text-gold">
                     <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.9 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.4 3.9H5.6L17.8 20Z"/></svg>
                   </a>
-                  <a href="https://tiktok.com/@sohamftbl" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok" className="text-paper-dim transition hover:text-gold">
-                    <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M19.6 6.2a5.5 5.5 0 0 1-3.4-1.1A5.6 5.6 0 0 1 14.4 2h-3.5v13.7a2.8 2.8 0 1 1-2.8-2.8c.3 0 .6 0 .9.1v-3.6a6.4 6.4 0 1 0 5.4 6.3V8.6a9 9 0 0 0 5.2 1.7V6.8c-.0 0 0-.4 0-.6Z"/></svg>
-                  </a>
                 </div>
                 <p className="mt-5 font-mono text-[10px] uppercase tracking-widest text-paper-dim">The Statistical Archive of Cristiano Ronaldo</p>
               </div>
