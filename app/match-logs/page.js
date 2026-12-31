@@ -35,6 +35,7 @@ const DEFAULT_FILTERS = {
   minGoalContributions: "Any",
   scoredBy: "",
   assistedBy: "",
+  scoredAgainst: "",
   goalType: "All",
   goalTypeMin: "Any",
   finish: "All",
@@ -401,6 +402,19 @@ function assistsToPlayerCount(matches, playerName) {
       total + (match.assistEvents || []).filter((event) =>
         event.optaAssist === true &&
         normalizeFilterName(event.assistedPlayer).includes(query)
+      ).length,
+    0
+  );
+}
+
+function goalsAgainstGoalkeeperCount(matches, goalkeeperName) {
+  const query = normalizeFilterName(goalkeeperName);
+  if (!query) return null;
+  return matches.reduce(
+    (total, match) =>
+      total + (match.goalEvents || []).filter((event) =>
+        event.optaGoal !== false &&
+        normalizeFilterName(event.goalkeeper).includes(query)
       ).length,
     0
   );
@@ -1069,6 +1083,10 @@ export default function MatchLogsPage() {
     () => assistsToPlayerCount(filtered, filters.scoredBy),
     [filtered, filters.scoredBy]
   );
+  const scoredAgainstGoalCount = useMemo(
+    () => goalsAgainstGoalkeeperCount(filtered, filters.scoredAgainst),
+    [filtered, filters.scoredAgainst]
+  );
   const detailedTotals = useMemo(() => {
     const summaryMatches = includeUnofficialStats
       ? filtered
@@ -1271,6 +1289,18 @@ export default function MatchLogsPage() {
                   className="rounded-lg border border-line bg-pitch px-3 py-2 text-sm text-paper placeholder:text-paper-dim/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold"
                 />
               </label>
+              <label className="flex flex-col gap-1">
+                <span className="font-mono text-[10px] uppercase tracking-widest text-paper-dim">
+                  Scored against
+                </span>
+                <input
+                  type="search"
+                  value={filters.scoredAgainst}
+                  onChange={(e) => updateFilter("scoredAgainst", e.target.value)}
+                  placeholder="e.g. Iker Casillas"
+                  className="rounded-lg border border-line bg-pitch px-3 py-2 text-sm text-paper placeholder:text-paper-dim/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold"
+                />
+              </label>
               <Select
                 label="Goal Type"
                 value={filters.goalType}
@@ -1433,6 +1463,9 @@ export default function MatchLogsPage() {
           value={totals.goals}
           detail={[
             goalFilterCounts.length > 0 ? goalFilterCounts.join(" · ") : null,
+            scoredAgainstGoalCount !== null
+              ? `${scoredAgainstGoalCount} ${scoredAgainstGoalCount === 1 ? "goal" : "goals"} against ${filters.scoredAgainst.trim()}`
+              : null,
             `${nonOptaGoals} non-Opta goals (not included in total)`,
           ].filter(Boolean).join(" · ")}
         />
