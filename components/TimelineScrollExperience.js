@@ -104,12 +104,36 @@ export default function TimelineScrollExperience({ events, children }) {
     setActiveId(event.anchorId);
   };
 
+  const jumpToToday = () => {
+    const today = new Date();
+    const todayString = today.getFullYear() + "-" +
+      String(today.getMonth() + 1).padStart(2, "0") + "-" +
+      String(today.getDate()).padStart(2, "0");
+    const latestEvent = [...events].reverse().find((event) => event.date <= todayString);
+    if (!latestEvent) return;
+    const node = document.getElementById(latestEvent.anchorId);
+    if (!node) return;
+    setSelectedDate(latestEvent.date);
+    setVisibleMonth(getMonthKey(latestEvent.date));
+    node.scrollIntoView({ behavior: "smooth", block: "center" });
+    setActiveId(latestEvent.anchorId);
+  };
+
   const selectDate = (dateString) => {
     if (eventsByDate.has(dateString)) setSelectedDate(dateString);
   };
 
   return (
     <>
+      <div className="mb-4 flex justify-end">
+        <button
+          type="button"
+          onClick={jumpToToday}
+          className="inline-flex items-center gap-2 rounded-lg border border-line px-4 py-2 text-xs font-semibold text-paper-dim transition hover:border-gold hover:text-gold"
+        >
+          Jump to today <ArrowDown size={14} />
+        </button>
+      </div>
       <details className="group mb-8 rounded-2xl border border-line bg-pitch-raised/70">
         <summary className="flex cursor-pointer list-none items-center justify-between gap-3 p-4 sm:p-5 [&::-webkit-details-marker]:hidden">
           <span className="flex items-center gap-2">
